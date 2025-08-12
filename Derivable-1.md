@@ -1,38 +1,39 @@
-# 1. Introducción
+# 1. Introduction
 
-La sección de **Introducción** describe el sistema y establece su contexto, objetivos y alcance.
 
-## 1.1 Perspectiva del Producto
-Este sistema es una página web interactiva que conecta a los usuarios con recomendaciones personalizadas de destinos y planes de viaje basados en sus descripciones generales. No se necesitan parámetros exactos ni planes muy detallados por parte del usuario, sino que el sistema hace uso de una **API de Inteligencia Artificial (IA)** que interpreta lo que el usuario expresa, sugiriendo destinos y planes que se ajusten a sus preferencias.
+## 1.1 Product Perspective
+This system is an interactive website that connects users with personalized recommendations for destinations and travel plans based on their general descriptions. No exact parameters or detailed plans are required from the user; instead, the system uses an **Artificial Intelligence (AI) API** that interprets what the user expresses, suggesting destinations and plans that match their preferences.
 
-El sistema se integra con la IA para procesar datos de entrada no estructurados (como descripciones libres del usuario sobre sus deseos de viaje) y generar recomendaciones.
+The system integrates with the AI to process unstructured input data (such as free-form descriptions from the user about their travel desires) and generate recommendations.
 
-**Interfaces y restricciones:**
-- **Interfaces de sistema**: La página web interactúa con la IA a través de una API que interpreta los datos del usuario y genera recomendaciones. No tiene dependencias directas de otros sistemas más allá de la comunicación con la API.
-- **Interfaces de usuario**: El sistema cuenta con una interfaz web donde los usuarios pueden ingresar sus preferencias de viaje en un formato libre, sin la necesidad de especificar detalles exactos.
-- **Interfaces de hardware**: No se requiere hardware especializado, solo dispositivos con acceso a internet para acceder al sitio web.
-- **Interfaces de software**: El sistema interactúa con la API de IA que realiza el análisis del texto ingresado por el usuario. Además, puede integrarse con otros servicios de recomendación de viajes o servicios de reservas (si es necesario en fases posteriores).
-- **Interfaces de comunicaciones**: La página web debe ser capaz de enviar y recibir datos de la API de IA de manera eficiente.
-- **Operaciones**: El sistema debe ser accesible 24/7 para que los usuarios puedan consultar y recibir recomendaciones en cualquier momento.
-- **Adaptaciones al sitio**: El sitio debe ser compatible con dispositivos móviles y de escritorio para ofrecer una experiencia fluida.
+**Interfaces and constraints:**
+- **System interfaces**: The website interacts with the AI through an API that interprets user data and generates recommendations. There are no direct dependencies on other systems apart from communication with the API.
+- **User interfaces**: The system provides a web interface where users can enter their travel preferences in a free-form format, without the need to specify exact details.
+- **Hardware interfaces**: No specialized hardware is required, only devices with internet access to reach the website.
+- **Software interfaces**: The system interacts with the AI API that analyzes the text entered by the user. It may also integrate with other travel recommendation or booking services (if necessary in future phases).
+- **Communication interfaces**: The website must be capable of sending and receiving data from the AI API efficiently.
+- **Operations**: The system must be accessible 24/7 so that users can consult and receive recommendations at any time.
+- **Site adaptation**: The site should be compatible with both mobile and desktop devices to provide a seamless experience.
 
-## 1.2 Funciones del Producto
-El sistema ofrecerá las siguientes funciones:
-1. **Interpretación de entradas del usuario**: Los usuarios proporcionan descripciones generales (sin detalles exactos) sobre lo que buscan para sus vacaciones.
-2. **Generación de recomendaciones**: A partir de los datos procesados por la IA, el sistema sugerirá destinos ideales y planes de viaje basados en las preferencias descritas por el usuario.
-3. **Interfaz de usuario**: Un sitio web donde el usuario pueda ingresar sus deseos de forma libre y obtener respuestas precisas.
-4. **Optimización de la experiencia del usuario**: El sistema se ajustará dinámicamente según las interacciones previas y las preferencias del usuario para ofrecer sugerencias cada vez más afinadas.
+## 1.2 Product Functions
+The system will provide the following functions:
+1. **Interpretation of user input**: Users provide general descriptions (without exact details) about what they are looking for in a vacation.
+2. **Recommendation generation**: Based on data processed by the AI, the system will suggest ideal destinations and travel plans based on the user’s preferences.
+3. **User interface**: A website where the user can freely input their desires and receive accurate suggestions.
+4. **Optimizing the user experience**: The system will adjust dynamically based on previous interactions and the user’s preferences to provide more refined suggestions over time.
 
-## 1.3 Características del Usuario
-Este sistema está diseñado para usuarios que:
-- No tienen un conocimiento técnico detallado sobre viajes.
-- Buscan una experiencia de planificación de viajes sencilla y dinámica.
-- Son de cualquier nivel educativo, ya que la interfaz está pensada para ser intuitiva y accesible.
-- Pueden ser viajeros frecuentes o personas que solo buscan planificar un viaje ocasional.
-- La solución debe ser accesible para personas con discapacidades, siguiendo las pautas de accesibilidad web.
+## 1.3 User Characteristics
+This system is designed for users who:
+- Do not have detailed technical knowledge about travel.
+- Are looking for a simple and dynamic travel planning experience.
+- Are of any educational level, as the interface is designed to be intuitive and accessible.
+- Could be frequent travelers or occasional planners.
+- The solution should be accessible for people with disabilities, following web accessibility guidelines.
 
-## 1.4 Limitaciones
-Algunas de las limitaciones que pueden influir en el desarrollo del proyecto son:
-- **Regulaciones**: Cumplir con las normativas locales de privacidad de datos (como GDPR si es aplicable).
-- **Limitaciones de hardware**: El sistema debe funcionar en la mayoría de los dispositivos de consumo común (móviles, tabletas y computadoras de escritorio).
-- **Interfaces con otras aplicaciones**: El sistema podría necesitar integrarse con plataformas de reservas de viajes o mapas
+## 1.4 Limitations
+Some limitations that may affect the project’s development include:
+- **Regulations**: Compliance with local data privacy regulations (such as GDPR, if applicable).
+- **Hardware limitations**: The system should work on most common consumer devices (mobiles, tablets, and desktop computers).
+- **Interfaces with other applications**: The system may need to integrate with travel booking platforms or maps in the future, which could require certain additional interfaces.
+- **Quality**: The system should be reliable, with high uptime and minimal downtime.
+- **Security**: Ensuring that user information is protected and no sensitive data is leaked.
