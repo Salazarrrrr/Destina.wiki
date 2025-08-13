@@ -44,41 +44,46 @@ Aquí tienes tu **sección extra del SRS** lista para pegar en el documento y re
 
 ---
 
+
+
 # 2. References
 
-**a) Sample input/output formats, cost analysis descriptions, or user survey results**
+## a) Sample Input/Output Formats, Cost Analysis Descriptions, or User Survey Results
 
-* **Sample Input:**
-  *"I’m planning to go to Spain in 2 weeks, specifically to Barcelona. I would like to stay in a hotel with a swimming pool. My budget is limited, so please minimize the prices."*
+**Sample Input:**
+*"I’m planning to go to Spain in 2 weeks, specifically to Barcelona. I would like to stay in a hotel with a swimming pool. My budget is limited, so please minimize the prices."*
 
-* **Sample Output:**
-  *Destination:* Barcelona, Spain
-  *Accommodation:* Hotel Sol y Mar – Double room with swimming pool access
-  *Price:* \$650 for 7 nights (taxes included)
-  *Available Dates:* March 14 – March 21, 2025
-  *Activities Nearby:* Sagrada Familia guided tour, Barceloneta Beach visit, Tapas tasting experience
-  *Transportation Options:* Metro L4 (direct to main attractions) – €1.50 per trip
-  *Budget Optimization:* Selected hotels with breakfast included and walking distance to attractions to reduce transportation costs.
+**Sample Output:**
 
----
-
-**b) Supporting or background information**
-
-This platform is a web application similar to Airbnb but enhanced with Artificial Intelligence (AI) capabilities to provide a personalized travel planning experience.
-Instead of manually browsing through countless listings and filters, users can simply describe their trip in natural language (destination, budget, and desired activities). The AI processes the request and delivers optimized recommendations, including accommodations, activities, and cost-effective travel arrangements. This approach improves decision-making speed and ensures better alignment with users’ preferences.
+* **Destination:** Barcelona, Spain
+* **Accommodation:** Hotel Sol y Mar – Double room with swimming pool access
+* **Price:** \$650 for 7 nights (taxes included)
+* **Available Dates:** March 14 – March 21, 2025
+* **Activities Nearby:** Sagrada Familia guided tour, Barceloneta Beach visit, Tapas tasting experience
+* **Transportation Options:** Metro L4 (direct to main attractions) – €1.50 per trip
+* **Budget Optimization:** Selected hotels with breakfast included and within walking distance of attractions to reduce transportation costs.
 
 ---
 
-**c) Problem to be solved by the software**
+## b) Supporting or Background Information
 
-Current travel and accommodation platforms often offer limited search filters that do not fully capture a traveler’s intent. While they may allow filtering by location, price, and basic amenities, they rarely consider specific activity preferences or proximity to planned attractions. This software addresses that gap by integrating AI-powered search to provide results that not only match accommodation needs but also align with the user’s planned activities, budget constraints, and travel timing.
+This platform is a web application similar to Airbnb but enhanced with **Artificial Intelligence (AI)** capabilities to deliver a personalized travel planning experience.
+Instead of manually browsing through numerous listings and filter options, users can simply describe their trip in natural language (destination, budget, and desired activities). The AI processes this unstructured input and generates optimized recommendations that include accommodations, activities, and budget-friendly travel arrangements.
+This approach improves decision-making efficiency and ensures a better match with users’ preferences.
 
 ---
 
-**d) Special packaging instructions**
+## c) Problem to Be Solved by the Software
+
+Most current travel and accommodation platforms offer limited filters that fail to fully capture a traveler’s intent. While they may allow searches by location, price, and basic amenities, they often overlook specific activity preferences or proximity to planned attractions.
+This software addresses that gap by integrating AI-powered search capabilities to deliver results that match not only accommodation needs but also the user’s planned activities, budget constraints, and travel dates.
+
+---
+
+## d) Special Packaging Instructions
 
 None.
 
+---
 
-
-
+If you want, I can also **style the "1. Introduction" section to match this exact tone and formatting**, so both parts feel like they came from the same professional document. That way, your SRS will have perfect consistency.
