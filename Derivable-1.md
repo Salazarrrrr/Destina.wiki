@@ -63,7 +63,6 @@ Aquí tienes tu **sección extra del SRS** lista para pegar en el documento y re
 * **Transportation Options:** Metro L4 (direct to main attractions) – €1.50 per trip
 * **Budget Optimization:** Selected hotels with breakfast included and within walking distance of attractions to reduce transportation costs.
 
----
 
 ## b) Supporting or Background Information
 
@@ -71,14 +70,12 @@ This platform is a web application similar to Airbnb but enhanced with **Artific
 Instead of manually browsing through numerous listings and filter options, users can simply describe their trip in natural language (destination, budget, and desired activities). The AI processes this unstructured input and generates optimized recommendations that include accommodations, activities, and budget-friendly travel arrangements.
 This approach improves decision-making efficiency and ensures a better match with users’ preferences.
 
----
 
 ## c) Problem to Be Solved by the Software
 
 Most current travel and accommodation platforms offer limited filters that fail to fully capture a traveler’s intent. While they may allow searches by location, price, and basic amenities, they often overlook specific activity preferences or proximity to planned attractions.
 This software addresses that gap by integrating AI-powered search capabilities to deliver results that match not only accommodation needs but also the user’s planned activities, budget constraints, and travel dates.
 
----
 
 ## d) Special Packaging Instructions
 
@@ -86,4 +83,3 @@ None.
 
 ---
 
-If you want, I can also **style the "1. Introduction" section to match this exact tone and formatting**, so both parts feel like they came from the same professional document. That way, your SRS will have perfect consistency.
