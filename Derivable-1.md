@@ -46,52 +46,46 @@ Aquí tienes tu **sección extra del SRS** lista para pegar en el documento y re
 
 # 2. References
 
-## a) Ejemplos de formatos de entrada/salida
 
-**Entrada (ejemplo)**
+## **Additional Supporting Information**
 
-```
-Tengo pensado ir a España en 2 semanas, a Barcelona y me gustaría estar en un hotel que tenga piscina. Tengo presupuesto limitado así que quiero que minimices los precios.
-```
+**a) Sample input/output formats, cost analysis descriptions, or user survey results**
 
-**Salida (ejemplo generado por IA)**
+* **Sample Input:**
+  *"I’m planning to go to Spain in 2 weeks, specifically to Barcelona. I would like to stay in a hotel with a swimming pool. My budget is limited, so please minimize the prices."*
 
-```
-Destino recomendado: Barcelona, España  
-Alojamiento: Hotel Mediterráneo Barcelona – Habitación doble con piscina  
-Precio estimado: 65 €/noche (total aproximado: 455 € por 7 noches)  
-Fechas disponibles: 12 al 19 de septiembre  
-Actividades recomendadas:  
-  - Tour guiado por la Sagrada Familia (25 €)  
-  - Visita al Parque Güell (10 €)  
-  - Excursión a la Costa Brava (50 €)  
-Resumen: El itinerario y las opciones fueron optimizadas para ajustarse a tu presupuesto limitado, priorizando hospedajes con piscina y cercanos a las atracciones solicitadas.
-```
+* **Sample Output (AI-generated example):**
+  *Destination:* Barcelona, Spain
+  *Accommodation:* Hotel Sol y Mar – Double room with swimming pool access
+  *Price:* \$650 for 7 nights (taxes included)
+  *Available Dates:* March 14 – March 21, 2025
+  *Activities Nearby:* Sagrada Familia guided tour, Barceloneta Beach visit, Tapas tasting experience
+  *Transportation Options:* Metro L4 (direct to main attractions) – €1.50 per trip
+  *Budget Optimization:* Selected hotels with breakfast included and walking distance to attractions to reduce transportation costs.
 
 ---
 
-## b) Información de contexto
+**b) Supporting or background information**
 
-Este sistema es una plataforma web para la búsqueda de destinos y alojamientos, inspirada en el modelo de negocio de Airbnb, pero con integración de inteligencia artificial para simplificar y mejorar la experiencia del usuario. En lugar de navegar entre múltiples filtros y categorías, el viajero describe en lenguaje natural sus preferencias, presupuesto y actividades deseadas, y la IA procesa esa información para generar la mejor propuesta personalizada. Esta tecnología combina análisis de datos de hospedajes, actividades, precios y ubicaciones para ofrecer itinerarios optimizados que ahorran tiempo y esfuerzo al usuario.
-
----
-
-## c) Descripción del problema a resolver
-
-En los sitios web de reservas de hospedaje, los filtros tradicionales suelen ser limitados para planificar un viaje completo. Los usuarios no solo buscan un lugar donde hospedarse, sino que también requieren cercanía a atracciones o actividades específicas, compatibilidad con su presupuesto y optimización de tiempo. Este software soluciona este problema al permitir al viajero describir en lenguaje natural lo que necesita y recibir una propuesta integral que combina alojamiento, actividades y costos ajustados a sus preferencias.
+This platform is a web application similar to Airbnb but enhanced with Artificial Intelligence (AI) capabilities to provide a personalized travel planning experience.
+Instead of manually browsing through countless listings and filters, users can simply describe their trip in natural language (destination, budget, and desired activities). The AI processes the request and delivers optimized recommendations, including accommodations, activities, and cost-effective travel arrangements. This approach improves decision-making speed and ensures better alignment with users’ preferences.
 
 ---
 
-## d) Instrucciones especiales de empaquetado
+**c) Problem to be solved by the software**
 
-No aplica.
-
----
-
-**¿Estos elementos forman parte oficial de los requisitos?**
-No.
+Current travel and accommodation platforms often offer limited search filters that do not fully capture a traveler’s intent. While they may allow filtering by location, price, and basic amenities, they rarely consider specific activity preferences or proximity to planned attractions. This software addresses that gap by integrating AI-powered search to provide results that not only match accommodation needs but also align with the user’s planned activities, budget constraints, and travel timing.
 
 ---
 
-Si quieres, puedo también integrarte esta sección dentro de un **SRS completo con su estructura estándar IEEE 830** para que el documento quede listo de principio a fin y no tengas que redactarlo desde cero.
+**d) Special packaging instructions**
+
+None.
+
+**Note:** These additional information items are **not** considered part of the formal requirements.
+
+---
+
+If you want, I can now **integrate this into a formal SRS section layout** so it looks like it came straight out of a professional software engineering document.
+
 
