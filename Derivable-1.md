@@ -44,9 +44,9 @@ Aquí tienes tu **sección extra del SRS** lista para pegar en el documento y re
 
 ---
 
-## Información de Apoyo Adicional
+# 2. References
 
-### a) Ejemplos de formatos de entrada/salida
+## a) Ejemplos de formatos de entrada/salida
 
 **Entrada (ejemplo)**
 
@@ -70,19 +70,19 @@ Resumen: El itinerario y las opciones fueron optimizadas para ajustarse a tu pre
 
 ---
 
-### b) Información de contexto
+## b) Información de contexto
 
 Este sistema es una plataforma web para la búsqueda de destinos y alojamientos, inspirada en el modelo de negocio de Airbnb, pero con integración de inteligencia artificial para simplificar y mejorar la experiencia del usuario. En lugar de navegar entre múltiples filtros y categorías, el viajero describe en lenguaje natural sus preferencias, presupuesto y actividades deseadas, y la IA procesa esa información para generar la mejor propuesta personalizada. Esta tecnología combina análisis de datos de hospedajes, actividades, precios y ubicaciones para ofrecer itinerarios optimizados que ahorran tiempo y esfuerzo al usuario.
 
 ---
 
-### c) Descripción del problema a resolver
+## c) Descripción del problema a resolver
 
 En los sitios web de reservas de hospedaje, los filtros tradicionales suelen ser limitados para planificar un viaje completo. Los usuarios no solo buscan un lugar donde hospedarse, sino que también requieren cercanía a atracciones o actividades específicas, compatibilidad con su presupuesto y optimización de tiempo. Este software soluciona este problema al permitir al viajero describir en lenguaje natural lo que necesita y recibir una propuesta integral que combina alojamiento, actividades y costos ajustados a sus preferencias.
 
 ---
 
-### d) Instrucciones especiales de empaquetado
+## d) Instrucciones especiales de empaquetado
 
 No aplica.
 
