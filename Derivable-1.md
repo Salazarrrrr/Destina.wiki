@@ -37,3 +37,61 @@ Some limitations that may affect the project’s development include:
 - **Interfaces with other applications**: The system may need to integrate with travel booking platforms or maps in the future, which could require certain additional interfaces.
 - **Quality**: The system should be reliable, with high uptime and minimal downtime.
 - **Security**: Ensuring that user information is protected and no sensitive data is leaked.
+
+
+Perfecto, con lo que me diste ya puedo armarte el esquema de acuerdo a lo que pedía el fragmento.
+Aquí tienes tu **sección extra del SRS** lista para pegar en el documento y rellenar si lo necesitas:
+
+---
+
+## Información de Apoyo Adicional
+
+### a) Ejemplos de formatos de entrada/salida
+
+**Entrada (ejemplo)**
+
+```
+Tengo pensado ir a España en 2 semanas, a Barcelona y me gustaría estar en un hotel que tenga piscina. Tengo presupuesto limitado así que quiero que minimices los precios.
+```
+
+**Salida (ejemplo generado por IA)**
+
+```
+Destino recomendado: Barcelona, España  
+Alojamiento: Hotel Mediterráneo Barcelona – Habitación doble con piscina  
+Precio estimado: 65 €/noche (total aproximado: 455 € por 7 noches)  
+Fechas disponibles: 12 al 19 de septiembre  
+Actividades recomendadas:  
+  - Tour guiado por la Sagrada Familia (25 €)  
+  - Visita al Parque Güell (10 €)  
+  - Excursión a la Costa Brava (50 €)  
+Resumen: El itinerario y las opciones fueron optimizadas para ajustarse a tu presupuesto limitado, priorizando hospedajes con piscina y cercanos a las atracciones solicitadas.
+```
+
+---
+
+### b) Información de contexto
+
+Este sistema es una plataforma web para la búsqueda de destinos y alojamientos, inspirada en el modelo de negocio de Airbnb, pero con integración de inteligencia artificial para simplificar y mejorar la experiencia del usuario. En lugar de navegar entre múltiples filtros y categorías, el viajero describe en lenguaje natural sus preferencias, presupuesto y actividades deseadas, y la IA procesa esa información para generar la mejor propuesta personalizada. Esta tecnología combina análisis de datos de hospedajes, actividades, precios y ubicaciones para ofrecer itinerarios optimizados que ahorran tiempo y esfuerzo al usuario.
+
+---
+
+### c) Descripción del problema a resolver
+
+En los sitios web de reservas de hospedaje, los filtros tradicionales suelen ser limitados para planificar un viaje completo. Los usuarios no solo buscan un lugar donde hospedarse, sino que también requieren cercanía a atracciones o actividades específicas, compatibilidad con su presupuesto y optimización de tiempo. Este software soluciona este problema al permitir al viajero describir en lenguaje natural lo que necesita y recibir una propuesta integral que combina alojamiento, actividades y costos ajustados a sus preferencias.
+
+---
+
+### d) Instrucciones especiales de empaquetado
+
+No aplica.
+
+---
+
+**¿Estos elementos forman parte oficial de los requisitos?**
+No.
+
+---
+
+Si quieres, puedo también integrarte esta sección dentro de un **SRS completo con su estructura estándar IEEE 830** para que el documento quede listo de principio a fin y no tengas que redactarlo desde cero.
+
