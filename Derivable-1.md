@@ -46,15 +46,12 @@ Aquí tienes tu **sección extra del SRS** lista para pegar en el documento y re
 
 # 2. References
 
-
-## **Additional Supporting Information**
-
 **a) Sample input/output formats, cost analysis descriptions, or user survey results**
 
 * **Sample Input:**
   *"I’m planning to go to Spain in 2 weeks, specifically to Barcelona. I would like to stay in a hotel with a swimming pool. My budget is limited, so please minimize the prices."*
 
-* **Sample Output (AI-generated example):**
+* **Sample Output:**
   *Destination:* Barcelona, Spain
   *Accommodation:* Hotel Sol y Mar – Double room with swimming pool access
   *Price:* \$650 for 7 nights (taxes included)
@@ -82,10 +79,6 @@ Current travel and accommodation platforms often offer limited search filters th
 
 None.
 
-**Note:** These additional information items are **not** considered part of the formal requirements.
 
----
-
-If you want, I can now **integrate this into a formal SRS section layout** so it looks like it came straight out of a professional software engineering document.
 
 
