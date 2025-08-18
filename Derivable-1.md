@@ -145,59 +145,86 @@ _All requirements meet the following characteristics: necessary, implementation-
 YouTube Link: https://youtu.be/LnGORsmwJY4
 
 ---
-# 4. Project Management
+# 5. Project Management
 
-Esteban Salazar
+### Esteban Salazar
 
-What did you do last week?
+- **What did you do last week?**
 I created the initial landing page using Next.js with a simple design and placeholder sections.
 
-What are you going to do this week?
+- **What are you going to do this week?**
 I will improve the structure of the landing page and prepare a basic form to capture destination and budget.
 
-Are there any obstacles in the way?
+- **Are there any obstacles in the way?**
 I need guidance on how the backend will receive the form data.
 
-Emmanuel Castañeda
+### Emmanuel Castañeda
 
-What did you do last week?
+- **What did you do last week?**
 I reviewed how to set up a Django project and explored how to configure it to connect with Next.js.
 
-What are you going to do this week?
+- **What are you going to do this week?**
 I will initialize the Django project and create the first API endpoint to test communication with the frontend.
 
-Are there any obstacles in the way?
+- **Are there any obstacles in the way?**
 I am not yet sure how to structure the connection between Django and the SQL database.
 
-Samuel Daza
+### Samuel Daza
 
-What did you do last week?
+- **What did you do last week?**
 I researched options for using PostgreSQL or MySQL with Django and identified some models we might need (users, trips, searches).
 
-What are you going to do this week?
+- **What are you going to do this week?**
 I will create a draft of the database schema and test the connection with Django locally.
 
-Are there any obstacles in the way?
+- **Are there any obstacles in the way?**
 I need the team to confirm what data will be stored first (users, search history, recommendations).
 
-Daniel Viana
+### Daniel Viana
 
-What did you do last week?
+- **What did you do last week?**
 I studied the OpenAI API documentation and tested a simple request to generate text responses.
 
-What are you going to do this week?
+- **What are you going to do this week?**
 I will test sending a destination and budget to ChatGPT to simulate a mock travel recommendation.
 
-Are there any obstacles in the way?
+- **Are there any obstacles in the way?**
 I need to know how the backend will integrate my API calls and where the responses will be stored.
 
-Jean Paul Guillot
+### Jean Paul Guillot
 
-What did you do last week?
+- **What did you do last week?**
 I organized the team’s tasks in Trello and wrote initial documentation about the project’s architecture.
 
-What are you going to do this week?
+- **What are you going to do this week?**
 I will document the integration plan (Next.js + Django + SQL + ChatGPT) and make sure everyone is aligned.
 
-Are there any obstacles in the way?
+- **Are there any obstacles in the way?**
 Sometimes tasks are not clearly defined, so I need more detailed input from each role to update the documentation.
+
+## Retrospective Report
+
+---
+
+## Continue Doing
+- Clear communication during weekly meetings.  
+- Organizing and tracking tasks in Trello.  
+- Documenting initial progress in the Wiki.  
+- Basic research on technologies (Next.js, Django, SQL, ChatGPT API).  
+
+---
+
+## Start Doing
+- Begin integrating small demos in meetings to validate progress.  
+- Define responsibilities more precisely for each member to avoid overlap.  
+- Start setting up a shared development environment for easier collaboration.  
+- Establish coding standards and a Git branching workflow.  
+
+---
+
+## Stop Doing
+- Avoid postponing commits until the end of the week — push code more frequently.  
+- Stop leaving tasks vague or without a clear scope.  
+- Reduce dependency on a single member for decisions — ensure collective input.  
+
+---
