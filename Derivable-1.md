@@ -139,4 +139,7 @@ _All requirements meet the following characteristics: necessary, implementation-
 **CR04** – The system shall be developed using web technologies that allow integration with the Artificial Intelligence API.  
 **CR05** – The system shall not store sensitive data such as credit card information unless compliant with PCI DSS standards.  
 
+---
+# 4. Video
 
+YouTube Link: https://youtu.be/LnGORsmwJY4
