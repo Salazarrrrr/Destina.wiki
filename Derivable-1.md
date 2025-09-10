@@ -140,6 +140,25 @@ _All requirements meet the following characteristics: necessary, implementation-
 **CR05** – The system shall not store sensitive data such as credit card information unless compliant with PCI DSS standards.  
 
 ---
+
+## 3.5 Diagrams
+
+### 1.1 Deployment Diagram
+<img width="2013" height="812" alt="Despliegue" src="https://github.com/user-attachments/assets/041aa1c0-7375-4a69-b76f-1a5a626d3bd9" />
+
+*Figure 1.1: Deployment Diagram of the system.*
+
+### 1.2 Component Diagram
+<img width="1891" height="440" alt="Componentes" src="https://github.com/user-attachments/assets/9f862d5a-e225-4439-9155-4a97c4ad8a01" />
+
+*Figure 1.2: Component Diagram of the system.*
+
+### 1.3 Data Model
+<img width="779" height="361" alt="Relacional" src="https://github.com/user-attachments/assets/7015fde7-b78f-4fc1-8aa9-8933514eecf7" />
+
+*Figure 1.3: Data Model (ERD) of the system.*
+
+---
 # 4. Video
 
 YouTube Link: https://youtu.be/LnGORsmwJY4
