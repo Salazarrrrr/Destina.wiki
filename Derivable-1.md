@@ -149,10 +149,9 @@ _All requirements meet the following characteristics: necessary, implementation-
 *Figure 1.1: Deployment Diagram of the system.*
 
 ### 1.2 Component Diagram
-<img width="1891" height="440" alt="Componentes" src="https://github.com/user-attachments/assets/9f862d5a-e225-4439-9155-4a97c4ad8a01" />
+![WhatsApp Image 2025-09-16 at 2 52 36 PM](https://github.com/user-attachments/assets/4990498d-f82e-4b52-a6ef-1e7e7bc6c5d0)
 
 *Figure 1.2: Component Diagram of the system.*
-![WhatsApp Image 2025-09-16 at 2 52 36 PM](https://github.com/user-attachments/assets/4990498d-f82e-4b52-a6ef-1e7e7bc6c5d0)
 
 ### 1.3 Data Model
 <img width="779" height="361" alt="Relacional" src="https://github.com/user-attachments/assets/7015fde7-b78f-4fc1-8aa9-8933514eecf7" />
