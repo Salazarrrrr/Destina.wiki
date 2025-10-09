@@ -146,7 +146,8 @@ _All requirements meet the following characteristics: necessary, implementation-
 *Figure 1.1: Deployment Diagram of the system.*
 
 ### 1.2 Component Diagram
-![WhatsApp Image 2025-09-16 at 2 52 36 PM](https://github.com/user-attachments/assets/4990498d-f82e-4b52-a6ef-1e7e7bc6c5d0)
+
+<img width="1504" height="579" alt="Componentesmejorado" src="https://github.com/user-attachments/assets/cb1cf952-7c7f-412c-928f-d5e16e481844" />
 
 *Figure 1.2: Component Diagram of the system.*
 
