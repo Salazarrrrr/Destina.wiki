@@ -39,9 +39,6 @@ Some limitations that may affect the project’s development include:
 - **Security**: Ensuring that user information is protected and no sensitive data is leaked.
 
 
-Perfecto, con lo que me diste ya puedo armarte el esquema de acuerdo a lo que pedía el fragmento.
-Aquí tienes tu **sección extra del SRS** lista para pegar en el documento y rellenar si lo necesitas:
-
 ---
 
 
