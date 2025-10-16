@@ -6,7 +6,8 @@
 <h4 data-start="448" data-end="475">1.1 Deployment Diagram</h4>
 <p data-start="476" data-end="729">This diagram represents the system’s infrastructure, showing the physical and logical nodes (frontend, backend, database, and network).<br data-start="611" data-end="614">
 It specifies the <strong data-start="631" data-end="670">technologies used in each component</strong>, such as programming languages, frameworks, or versions.</p>
-<p data-start="731" data-end="742"><strong data-start="731" data-end="742">[Image]</strong></p>
+<img width="1237" height="730" alt="Captura de pantalla 2025-10-16 003441" src="https://github.com/user-attachments/assets/89d21c68-3ca1-4e41-b3a1-4f0097c652f9" />
+
 <p data-start="744" data-end="966"><strong data-start="744" data-end="760">Description:</strong><br data-start="760" data-end="763">
 The deployment diagram illustrates how the system components interact within the hardware and software environment, including the connections between the client interface, backend services, and database.</p>
 <hr data-start="968" data-end="971">
