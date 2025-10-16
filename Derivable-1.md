@@ -136,25 +136,7 @@ _All requirements meet the following characteristics: necessary, implementation-
 **CR04** – The system shall be developed using web technologies that allow integration with the Artificial Intelligence API.  
 **CR05** – The system shall not store sensitive data such as credit card information unless compliant with PCI DSS standards.  
 
----
 
-## 3.5 Diagrams
-
-### 1.1 Deployment Diagram
-<img width="2013" height="812" alt="Despliegue" src="https://github.com/user-attachments/assets/041aa1c0-7375-4a69-b76f-1a5a626d3bd9" />
-
-*Figure 1.1: Deployment Diagram of the system.*
-
-### 1.2 Component Diagram
-
-<img width="1504" height="579" alt="Componentesmejorado" src="https://github.com/user-attachments/assets/cb1cf952-7c7f-412c-928f-d5e16e481844" />
-
-*Figure 1.2: Component Diagram of the system.*
-
-### 1.3 Data Model
-<img width="779" height="361" alt="Relacional" src="https://github.com/user-attachments/assets/7015fde7-b78f-4fc1-8aa9-8933514eecf7" />
-
-*Figure 1.3: Data Model (ERD) of the system.*
 
 ---
 # 4. Video
