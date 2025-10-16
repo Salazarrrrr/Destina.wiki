@@ -50,7 +50,20 @@ External Services (Future): Provides potential integrations with booking and geo
 
 
 <p data-start="2500" data-end="2615"><strong data-start="2500" data-end="2516">Description:</strong><br data-start="2516" data-end="2519">
-New tables have been added to manage <strong data-start="2556" data-end="2572">AI responses</strong>, <strong data-start="2574" data-end="2591">user feedback</strong>, and <strong data-start="2597" data-end="2612">system logs</strong>.</p>
+The Entity-Relationship Diagram (ERD) represents the database schema for Destina, defining entities and relationships that support user interaction and recommendation storage.
+Main entities include:
+
+User: Stores user credentials and registration details.
+
+Destination: Contains information about destinations recommended by the system.
+
+Recommendation: Links users to AI-generated travel suggestions.
+
+Review: Allows users to rate and comment on destinations.
+
+Favorite: Records destinations marked as favorites by users.
+
+Utility: Supports extra features such as historical or analytical data.
 <ul data-start="2616" data-end="2871">
 <li data-start="2616" data-end="2661">
 <p data-start="2618" data-end="2661"><strong data-start="2618" data-end="2626">User</strong> → personal info and preferences.</p>
