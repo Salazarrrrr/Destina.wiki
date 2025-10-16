@@ -101,7 +101,7 @@ Supports future scalability for analytics, AI-driven recommendations, and real-t
 <p data-start="3013" data-end="3180">The <em data-start="3017" data-end="3026">Destina</em> brand aims to convey <strong data-start="3048" data-end="3085">trust, simplicity, and innovation</strong> in digital travel planning.<br data-start="3113" data-end="3116">
 This section defines the key elements of the project’s identity.</p>
 <img width="1024" height="1024" alt="WhatsApp Image 2025-10-15 at 9 26 39 PM" src="https://github.com/user-attachments/assets/b0fdfb41-41c0-4c87-bee9-a81e4c7ca1ae" />
-<h2 Project Management — Deliverable 3 </<h2>
+<h2 data-start="2990" data-end="3011">2. project management</h2>
 <!--StartFragment--><html><head></head><body>
 Member | Role | Responsibilities
 -- | -- | --
