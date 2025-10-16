@@ -49,7 +49,8 @@ AI Integration (OpenAI API) | Generates personalized travel suggestions using na
 <hr data-start="2367" data-end="2370">
 <h3 data-start="2372" data-end="2390">1.3 Data Model</h3>
 <p data-start="2391" data-end="2485">The updated Relational Data Model (RDS) reflects database enhancements required for the MVP.</p>
-<img width="982" height="440" alt="Captura de pantalla 2025-10-16 004019" src="https://github.com/user-attachments/assets/1c96a7f9-2893-41d4-9167-379a31905070" />
+<img width="1088" height="650" alt="Untitled" src="https://github.com/user-attachments/assets/5ff74729-ecac-4183-bb23-5ccf85e99d33" />
+
 
 <p data-start="2500" data-end="2615"><strong data-start="2500" data-end="2516">Description:</strong><br data-start="2516" data-end="2519">
 New tables have been added to manage <strong data-start="2556" data-end="2572">AI responses</strong>, <strong data-start="2574" data-end="2591">user feedback</strong>, and <strong data-start="2597" data-end="2612">system logs</strong>.</p>
@@ -75,6 +76,7 @@ New tables have been added to manage <strong data-start="2556" data-end="2572">A
 <p data-start="3013" data-end="3180">The <em data-start="3017" data-end="3026">Destina</em> brand aims to convey <strong data-start="3048" data-end="3085">trust, simplicity, and innovation</strong> in digital travel planning.<br data-start="3113" data-end="3116">
 This section defines the key elements of the project’s identity.</p>
 <p data-start="3182" data-end="3205"><strong data-start="3182" data-end="3191">Logo:</strong><br data-start="3191" data-end="3194">
-<strong data-start="3194" data-end="3205">[Image]</strong></p><!--EndFragment-->
+![WhatsApp Image 2025-10-15 at 9 26 39 PM](https://github.com/user-attachments/assets/6c664149-0cdd-43e5-a511-6be785e3fae3)
+
 </body>
 </html>
