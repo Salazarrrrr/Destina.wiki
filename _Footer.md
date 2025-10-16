@@ -9,7 +9,8 @@ It specifies the <strong data-start="631" data-end="670">technologies used in ea
 <img width="1237" height="730" alt="Captura de pantalla 2025-10-16 003441" src="https://github.com/user-attachments/assets/89d21c68-3ca1-4e41-b3a1-4f0097c652f9" />
 
 <p data-start="744" data-end="966"><strong data-start="744" data-end="760">Description:</strong><br data-start="760" data-end="763">
-The deployment diagram illustrates how the system components interact within the hardware and software environment, including the connections between the client interface, backend services, and database.</p>
+The deployment diagram shows how the client-side (Next.js interface), backend (Django REST API), and PostgreSQL database interact through an HTTP network.
+The frontend communicates with the backend through REST endpoints, while the backend handles requests, processes data, and manages persistent storage.
 <hr data-start="968" data-end="971">
 <h4 data-start="973" data-end="999">1.2 Component Diagram</h4>
 <p data-start="1000" data-end="1171">This diagram represents the <strong data-start="1028" data-end="1048">software modules</strong> and their dependency relationships.<br data-start="1084" data-end="1087">
@@ -17,14 +18,18 @@ Each component should include its name and a short description of its functional
 <img width="1157" height="732" alt="Captura de pantalla 2025-10-16 003917" src="https://github.com/user-attachments/assets/df6f1f75-4963-43de-ba6b-f7d0f6df3e12" />
 
 <p data-start="1186" data-end="1204"><strong data-start="1186" data-end="1202">Description:</strong></p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Component | Description
 -- | --
-Frontend | User interface that allows interaction with the system.
-Backend API | Handles requests, business logic, and communication with the database.
-Database | Stores user data, sessions, and other relevant information.
+Frontend (Next.js) | Provides the user interface where travelers interact with the system and input their travel preferences.
+Backend API (Django REST Framework) | Processes client requests, manages business logic, and communicates with the database.
+Database (PostgreSQL) | Stores all user information, preferences, travel histories, and generated recommendations.
 
-</div></div>
+</body></html><!--EndFragment-->
+</body>
+</html></div></div>
 <hr data-start="1498" data-end="1501">
 <h4 data-start="1503" data-end="1522">1.3 Data Model</h4>
 <p data-start="1523" data-end="1662">The <strong data-start="1527" data-end="1558">Relational Data Model (RDS)</strong> defines the structure of the database, including tables, attributes, primary keys, and relationships.</p>
