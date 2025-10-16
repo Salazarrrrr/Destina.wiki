@@ -38,9 +38,5 @@ Database (PostgreSQL) | Stores all user information, preferences, travel histori
 <p data-start="1677" data-end="1828"><strong data-start="1677" data-end="1693">Description:</strong><br data-start="1693" data-end="1696">
 The data model represents entities such as <code data-start="1739" data-end="1745">User</code>, <code data-start="1747" data-end="1753">Lead</code>, and <code data-start="1759" data-end="1766">Place</code>, as well as their one-to-many and many-to-many relationships.</p>
 <hr data-start="1830" data-end="1833">
-<h3 data-start="1835" data-end="1849">2. Mockups</h3>
-<p data-start="1851" data-end="1987">The mockups show the <strong data-start="1872" data-end="1896">main user interfaces</strong> at the wireframe level, illustrating how the requirements from Sprint 2 are implemented.</p>
-<p data-start="1989" data-end="2016"><strong data-start="1989" data-end="2000">[Image]</strong><br data-start="2000" data-end="2003">
-<strong data-start="2003" data-end="2014">[Image]</strong></p><!--EndFragment-->
 </body>
 </html>
