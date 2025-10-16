@@ -49,5 +49,17 @@ Review: Allows users to rate and comment on destinations.
 Favorite: Records destinations marked as favorites by users.
 
 Utility: Supports extra features such as historical or analytical data.
+
+<!--StartFragment--><html><head></head><body>
+Member | Role | Responsibilities
+-- | -- | --
+Esteban Salazar | Frontend Developer | Develops the landing page and user interface using Next.js; ensures responsiveness and component organization.
+Emmanuel Castañeda | Backend Developer | Implements the Django API, manages endpoints, and integrates frontend-backend communication.
+Samuel Daza | Database Engineer | Designs and manages the relational data model; ensures database connectivity and schema consistency.
+Daniel Viana | AI Integration Specialist | Manages connection with the OpenAI API, tests data requests, and implements initial recommendation logic.
+Jean Paul Guillot | Project Manager / Documenter | Organizes team progress in Trello, maintains the Wiki documentation, and ensures alignment between roles.
+
+<!--EndFragment-->
+
 </body>
 </html>
