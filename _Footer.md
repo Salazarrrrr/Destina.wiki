@@ -28,7 +28,8 @@ Database | Stores user data, sessions, and other relevant information.
 <hr data-start="1498" data-end="1501">
 <h4 data-start="1503" data-end="1522">1.3 Data Model</h4>
 <p data-start="1523" data-end="1662">The <strong data-start="1527" data-end="1558">Relational Data Model (RDS)</strong> defines the structure of the database, including tables, attributes, primary keys, and relationships.</p>
-<p data-start="1664" data-end="1675"><strong data-start="1664" data-end="1675">[Image]</strong></p>
+<img width="982" height="440" alt="Captura de pantalla 2025-10-16 004019" src="https://github.com/user-attachments/assets/a99af052-ac8b-425c-a1e5-0a253a316d9e" />
+
 <p data-start="1677" data-end="1828"><strong data-start="1677" data-end="1693">Description:</strong><br data-start="1693" data-end="1696">
 The data model represents entities such as <code data-start="1739" data-end="1745">User</code>, <code data-start="1747" data-end="1753">Lead</code>, and <code data-start="1759" data-end="1766">Place</code>, as well as their one-to-many and many-to-many relationships.</p>
 <hr data-start="1830" data-end="1833">
