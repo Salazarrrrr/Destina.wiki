@@ -103,8 +103,7 @@ This section defines the key elements of the project’s identity.</p>
 <img width="1024" height="1024" alt="WhatsApp Image 2025-10-15 at 9 26 39 PM" src="https://github.com/user-attachments/assets/b0fdfb41-41c0-4c87-bee9-a81e4c7ca1ae" />
 <h2 data-start="2990" data-end="3011">2. project management</h2>
 
-<html>
-<body>
+
 <!--StartFragment--><html><head></head><body>
 Member | Role | Responsibilities
 -- | -- | --
@@ -115,7 +114,6 @@ Daniel Viana | AI Integration Specialist | Integrates ChatGPT with Django API, h
 Jean Paul Guillot | Project Manager / QA | Coordinates testing sessions, ensures documentation delivery, and oversees final integration of components.
 
 </body></html><!--EndFragment-->
-</body>
-</html>
+
 </body>
 </html>
