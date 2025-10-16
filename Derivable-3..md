@@ -13,22 +13,10 @@ This diagram illustrates the system’s physical and logical architecture, detai
 It shows the interaction between client devices (PC and mobile) and the cloud-based server, which hosts all application components.
 The server environment runs on Linux and includes modules such as User Management, Recommendations, Destinations, and Plans, all built with Django and the Django REST Framework.
 Communication between components occurs through secure HTTPS connections, ensuring confidentiality between the client, server, and external services like AI APIs and Map/Booking APIs.
-<strong data-start="1076" data-end="1090">OpenAI API</strong>.<br data-start="1091" data-end="1094">
-Each component now interacts dynamically:</p>
-<ul data-start="1138" data-end="1360">
-<li data-start="1138" data-end="1191">
-<p data-start="1140" data-end="1191">The <strong data-start="1144" data-end="1156">frontend</strong> sends user input to the backend.</p>
-</li>
-<li data-start="1192" data-end="1251">
-<p data-start="1194" data-end="1251">The <strong data-start="1198" data-end="1209">backend</strong> processes and sends data to the AI API.</p>
-</li>
-<li data-start="1252" data-end="1360">
-<p data-start="1254" data-end="1360">The <strong data-start="1258" data-end="1264">AI</strong> returns recommendations that are stored in the database and displayed to the user in real time.</p>
+
 </li>
 </ul>
-<blockquote data-start="1362" data-end="1476">
-<p data-start="1364" data-end="1476">Updates include: real API integration, deployed server configuration, and enhanced data flow between components.</p>
-</blockquote>
+
 <hr data-start="1478" data-end="1481">
 <h3 data-start="1483" data-end="1508">1.2 Component Diagram</h3>
 <p data-start="1509" data-end="1730">This component diagram illustrates refinements in <em data-start="1559" data-end="1568">Destina</em>’s software structure.<br data-start="1590" data-end="1593">
