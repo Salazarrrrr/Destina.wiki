@@ -9,9 +9,11 @@ It includes improvements made after previous iterations and provides visual evid
 <p data-start="664" data-end="888">This updated diagram refines the infrastructure defined in Deliverable 2.<br data-start="737" data-end="740">
 It includes new nodes and configurations that reflect the <strong data-start="798" data-end="835">current implementation of the MVP</strong>, with details of the technologies and versions used.</p>
 <img width="1237" height="730" alt="Captura de pantalla 2025-10-16 003441" src="https://github.com/user-attachments/assets/e4606841-7eda-4b3e-99ad-c704459a0d73" />
-
-<p data-start="903" data-end="1137"><strong data-start="903" data-end="919">Description:</strong><br data-start="919" data-end="922">
-The improved deployment diagram integrates the frontend (Next.js), backend (Django REST API), and database (PostgreSQL), along with the connection to the <strong data-start="1076" data-end="1090">OpenAI API</strong>.<br data-start="1091" data-end="1094">
+This diagram illustrates the system’s physical and logical architecture, detailing how Destina operates across multiple devices and environments.
+It shows the interaction between client devices (PC and mobile) and the cloud-based server, which hosts all application components.
+The server environment runs on Linux and includes modules such as User Management, Recommendations, Destinations, and Plans, all built with Django and the Django REST Framework.
+Communication between components occurs through secure HTTPS connections, ensuring confidentiality between the client, server, and external services like AI APIs and Map/Booking APIs.
+<strong data-start="1076" data-end="1090">OpenAI API</strong>.<br data-start="1091" data-end="1094">
 Each component now interacts dynamically:</p>
 <ul data-start="1138" data-end="1360">
 <li data-start="1138" data-end="1191">
