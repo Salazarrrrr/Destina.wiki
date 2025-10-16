@@ -14,7 +14,8 @@ The deployment diagram illustrates how the system components interact within the
 <h4 data-start="973" data-end="999">1.2 Component Diagram</h4>
 <p data-start="1000" data-end="1171">This diagram represents the <strong data-start="1028" data-end="1048">software modules</strong> and their dependency relationships.<br data-start="1084" data-end="1087">
 Each component should include its name and a short description of its functionality.</p>
-<p data-start="1173" data-end="1184"><strong data-start="1173" data-end="1184">[Image]</strong></p>
+<img width="1157" height="732" alt="Captura de pantalla 2025-10-16 003917" src="https://github.com/user-attachments/assets/df6f1f75-4963-43de-ba6b-f7d0f6df3e12" />
+
 <p data-start="1186" data-end="1204"><strong data-start="1186" data-end="1202">Description:</strong></p>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Component | Description
