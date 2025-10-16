@@ -50,7 +50,7 @@ Favorite: Records destinations marked as favorites by users.
 
 Utility: Supports extra features such as historical or analytical data.
 
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment--><html><head>
 Member | Role | Responsibilities
 -- | -- | --
 Esteban Salazar | Frontend Developer | Develops the landing page and user interface using Next.js; ensures responsiveness and component organization.
@@ -59,7 +59,7 @@ Samuel Daza | Database Engineer | Designs and manages the relational data model;
 Daniel Viana | AI Integration Specialist | Manages connection with the OpenAI API, tests data requests, and implements initial recommendation logic.
 Jean Paul Guillot | Project Manager / Documenter | Organizes team progress in Trello, maintains the Wiki documentation, and ensures alignment between roles.
 
-<!--EndFragment-->
+</head><body><!--EndFragment-->
 
 </body>
 </html>
