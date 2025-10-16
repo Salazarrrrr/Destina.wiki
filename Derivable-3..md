@@ -102,5 +102,15 @@ Supports future scalability for analytics, AI-driven recommendations, and real-t
 This section defines the key elements of the project’s identity.</p>
 <img width="1024" height="1024" alt="WhatsApp Image 2025-10-15 at 9 26 39 PM" src="https://github.com/user-attachments/assets/b0fdfb41-41c0-4c87-bee9-a81e4c7ca1ae" />
 
+<!--StartFragment--><html><head></head><body>
+Member | Role | Responsibilities
+-- | -- | --
+Esteban Salazar | Frontend Developer | Implements the final UI and integrates components dynamically with backend data.
+Emmanuel Castañeda | Backend Developer | Finalizes API endpoints, connects AI recommendation flow, and ensures authentication logic.
+Samuel Daza | Database Engineer | Optimizes queries, ensures data persistence, and performs database migrations.
+Daniel Viana | AI Integration Specialist | Integrates ChatGPT with Django API, handles prompt engineering and model fine-tuning for results.
+Jean Paul Guillot | Project Manager / QA | Coordinates testing sessions, ensures documentation delivery, and oversees final integration of components.
+
+<!--EndFragment-->
 </body>
 </html>
