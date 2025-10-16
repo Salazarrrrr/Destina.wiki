@@ -50,37 +50,52 @@ External Services (Future): Provides potential integrations with booking and geo
 
 
 <p data-start="2500" data-end="2615"><strong data-start="2500" data-end="2516">Description:</strong><br data-start="2516" data-end="2519">
-The Entity-Relationship Diagram (ERD) represents the database schema for Destina, defining entities and relationships that support user interaction and recommendation storage.
-Main entities include:
+This diagram represents the Relational Data Model (RDM) of Destina, capturing all core entities, their attributes, and the relationships among them.
+It provides a clear overview of how users, destinations, listings, and bookings interact within the system, forming the backbone of data storage and operations.
 
-User: Stores user credentials and registration details.
+Main Entities:
 
-Destination: Contains information about destinations recommended by the system.
+User:
+Stores authentication and profile details such as email, password hash, and role.
+Each user can create listings, make bookings, and send chat messages.
 
-Recommendation: Links users to AI-generated travel suggestions.
+Destination:
+Represents travel destinations with attributes like name, country, and description.
+It’s linked to multiple listings and serves as the geographical anchor for recommendations.
 
-Review: Allows users to rate and comment on destinations.
+Category:
+Defines classification tags for listings (e.g., “Beach”, “Mountain”, “City Escape”).
+Each category can have an icon and description for UI representation.
 
-Favorite: Records destinations marked as favorites by users.
+Listing:
+Central entity representing an accommodation or experience offered by a host.
+It references a User (host), a Destination, and a Category.
+Contains details like price, rating average, and activation status.
 
-Utility: Supports extra features such as historical or analytical data.
-<ul data-start="2616" data-end="2871">
-<li data-start="2616" data-end="2661">
-<p data-start="2618" data-end="2661"><strong data-start="2618" data-end="2626">User</strong> → personal info and preferences.</p>
-</li>
-<li data-start="2662" data-end="2736">
-<p data-start="2664" data-end="2736"><strong data-start="2664" data-end="2682">Recommendation</strong> → AI-generated results with timestamps and budgets.</p>
-</li>
-<li data-start="2737" data-end="2808">
-<p data-start="2739" data-end="2808"><strong data-start="2739" data-end="2751">Feedback</strong> → stores user ratings and comments on recommendations.</p>
-</li>
-<li data-start="2809" data-end="2871">
-<p data-start="2811" data-end="2871"><strong data-start="2811" data-end="2820">Place</strong> → destinations connected to each recommendation.</p>
-</li>
-</ul>
-<blockquote data-start="2873" data-end="2983">
-<p data-start="2875" data-end="2983">These additions ensure traceability, analytics capability, and continuous improvement through user feedback.</p>
-</blockquote>
+Image:
+Stores image URLs for each listing, allowing one to be marked as the main image for display.
+
+Booking:
+Manages reservations, linking a User to a Listing.
+Includes fields for start and end dates, total price, booking status, and creation timestamp.
+
+ChatMessage:
+Enables communication between users and the system (or AI assistant).
+Each message is associated with a session and includes metadata like sender, text, and timestamp.
+
+PopularSearch:
+Records trending user searches to improve recommendation algorithms.
+Tracks search text and how many times each term has been used.
+
+Design Highlights:
+
+Fully normalized structure for efficiency and data consistency.
+
+Designed for relational databases such as PostgreSQL or MySQL.
+
+Facilitates easy integration with Django ORM and REST APIs.
+
+Supports future scalability for analytics, AI-driven recommendations, and real-time messaging.
 <hr data-start="2985" data-end="2988">
 <h2 data-start="2990" data-end="3011">2. Corporate Image</h2>
 <p data-start="3013" data-end="3180">The <em data-start="3017" data-end="3026">Destina</em> brand aims to convey <strong data-start="3048" data-end="3085">trust, simplicity, and innovation</strong> in digital travel planning.<br data-start="3113" data-end="3116">
