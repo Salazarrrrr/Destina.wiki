@@ -8,10 +8,10 @@
 It specifies the <strong data-start="631" data-end="670">technologies used in each component</strong>, such as programming languages, frameworks, or versions.</p>
 <img width="1237" height="730" alt="Captura de pantalla 2025-10-16 003441" src="https://github.com/user-attachments/assets/89d21c68-3ca1-4e41-b3a1-4f0097c652f9" />
 
-<p data-start="744" data-end="966"><strong data-start="744" data-end="760">Description:</strong><br data-start="760" data-end="763">
-The deployment diagram shows how the client-side (Next.js interface), backend (Django REST API), and PostgreSQL database interact through an HTTP network.
-The frontend communicates with the backend through REST endpoints, while the backend handles requests, processes data, and manages persistent storage.
-<hr data-start="968" data-end="971">
+This diagram illustrates the system’s physical and logical architecture, detailing how Destina operates across multiple devices and environments.
+It shows the interaction between client devices (PC and mobile) and the cloud-based server, which hosts all application components.
+The server environment runs on Linux and includes modules such as User Management, Recommendations, Destinations, and Plans, all built with Django and the Django REST Framework.
+Communication between components occurs through secure HTTPS connections, ensuring confidentiality between the client, server, and external services like AI APIs and Map/Booking APIs.
 <h4 data-start="973" data-end="999">1.2 Component Diagram</h4>
 <p data-start="1000" data-end="1171">This diagram represents the <strong data-start="1028" data-end="1048">software modules</strong> and their dependency relationships.<br data-start="1084" data-end="1087">
 Each component should include its name and a short description of its functionality.</p>
