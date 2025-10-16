@@ -34,7 +34,7 @@ Database (PostgreSQL) | Stores all user information, preferences, travel histori
 <h4 data-start="1503" data-end="1522">1.3 Data Model</h4>
 <p data-start="1523" data-end="1662">The <strong data-start="1527" data-end="1558">Relational Data Model (RDS)</strong> defines the structure of the database, including tables, attributes, primary keys, and relationships.</p>
 <img width="982" height="440" alt="Captura de pantalla 2025-10-16 004019" src="https://github.com/user-attachments/assets/a99af052-ac8b-425c-a1e5-0a253a316d9e" />
-**Descripción**
+<h2Descripción/h2>
 The Entity-Relationship Diagram (ERD) represents the database schema for Destina, defining entities and relationships that support user interaction and recommendation storage.
 Main entities include:
 
