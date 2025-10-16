@@ -8,7 +8,8 @@ It includes improvements made after previous iterations and provides visual evid
 <h3 data-start="637" data-end="663">1.1 Deployment Diagram</h3>
 <p data-start="664" data-end="888">This updated diagram refines the infrastructure defined in Deliverable 2.<br data-start="737" data-end="740">
 It includes new nodes and configurations that reflect the <strong data-start="798" data-end="835">current implementation of the MVP</strong>, with details of the technologies and versions used.</p>
-<p data-start="890" data-end="901"><strong data-start="890" data-end="901">[Image]</strong></p>
+<img width="1237" height="730" alt="Captura de pantalla 2025-10-16 003441" src="https://github.com/user-attachments/assets/e4606841-7eda-4b3e-99ad-c704459a0d73" />
+
 <p data-start="903" data-end="1137"><strong data-start="903" data-end="919">Description:</strong><br data-start="919" data-end="922">
 The improved deployment diagram integrates the frontend (Next.js), backend (Django REST API), and database (PostgreSQL), along with the connection to the <strong data-start="1076" data-end="1090">OpenAI API</strong>.<br data-start="1091" data-end="1094">
 Each component now interacts dynamically:</p>
@@ -30,7 +31,8 @@ Each component now interacts dynamically:</p>
 <h3 data-start="1483" data-end="1508">1.2 Component Diagram</h3>
 <p data-start="1509" data-end="1730">This component diagram illustrates refinements in <em data-start="1559" data-end="1568">Destina</em>’s software structure.<br data-start="1590" data-end="1593">
 Modules are now more defined, highlighting responsibilities, dependencies, and new features such as API integration and data persistence.</p>
-<p data-start="1732" data-end="1743"><strong data-start="1732" data-end="1743">[Image]</strong></p>
+<img width="1157" height="732" alt="Captura de pantalla 2025-10-16 003917" src="https://github.com/user-attachments/assets/394eec55-7048-4263-b93a-db1a4290b428" />
+
 <p data-start="1745" data-end="1763"><strong data-start="1745" data-end="1761">Description:</strong></p>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Component | Description
@@ -47,7 +49,8 @@ AI Integration (OpenAI API) | Generates personalized travel suggestions using na
 <hr data-start="2367" data-end="2370">
 <h3 data-start="2372" data-end="2390">1.3 Data Model</h3>
 <p data-start="2391" data-end="2485">The updated Relational Data Model (RDS) reflects database enhancements required for the MVP.</p>
-<p data-start="2487" data-end="2498"><strong data-start="2487" data-end="2498">[Image]</strong></p>
+<img width="982" height="440" alt="Captura de pantalla 2025-10-16 004019" src="https://github.com/user-attachments/assets/1c96a7f9-2893-41d4-9167-379a31905070" />
+
 <p data-start="2500" data-end="2615"><strong data-start="2500" data-end="2516">Description:</strong><br data-start="2516" data-end="2519">
 New tables have been added to manage <strong data-start="2556" data-end="2572">AI responses</strong>, <strong data-start="2574" data-end="2591">user feedback</strong>, and <strong data-start="2597" data-end="2612">system logs</strong>.</p>
 <ul data-start="2616" data-end="2871">
