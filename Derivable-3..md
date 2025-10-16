@@ -75,7 +75,7 @@ New tables have been added to manage <strong data-start="2556" data-end="2572">A
 <h2 data-start="2990" data-end="3011">2. Corporate Image</h2>
 <p data-start="3013" data-end="3180">The <em data-start="3017" data-end="3026">Destina</em> brand aims to convey <strong data-start="3048" data-end="3085">trust, simplicity, and innovation</strong> in digital travel planning.<br data-start="3113" data-end="3116">
 This section defines the key elements of the project’s identity.</p>
-![WhatsApp Image 2025-10-15 at 9 26 39 PM](https://github.com/user-attachments/assets/df5905bf-db81-4004-a451-598c8af4f167)
+<img width="1024" height="1024" alt="WhatsApp Image 2025-10-15 at 9 26 39 PM" src="https://github.com/user-attachments/assets/b0fdfb41-41c0-4c87-bee9-a81e4c7ca1ae" />
 
 </body>
 </html>
