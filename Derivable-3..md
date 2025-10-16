@@ -102,7 +102,7 @@ Supports future scalability for analytics, AI-driven recommendations, and real-t
 This section defines the key elements of the project’s identity.</p>
 <img width="1024" height="1024" alt="WhatsApp Image 2025-10-15 at 9 26 39 PM" src="https://github.com/user-attachments/assets/b0fdfb41-41c0-4c87-bee9-a81e4c7ca1ae" />
 <h2 data-start="2990" data-end="3011">2. project management</h2>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment-->
 Member | Role | Responsibilities
 -- | -- | --
 Esteban Salazar | Frontend Developer | Implements the final UI and integrates components dynamically with backend data.
