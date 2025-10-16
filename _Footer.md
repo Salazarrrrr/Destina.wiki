@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-start="353" data-end="413">🧩 Deliverable 2: Solution Design + Functionality Preview</h2>
+<!--StartFragment--><h2 data-start="353" data-end="413">Deliverable 2: Solution Design + Functionality Preview</h2>
 <h3 data-start="415" data-end="441">1. Architecture &amp; Data</h3>
 <hr data-start="443" data-end="446">
 <h4 data-start="448" data-end="475">1.1 Deployment Diagram</h4>
