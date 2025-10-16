@@ -15,7 +15,7 @@ The frontend communicates with the backend through REST endpoints, while the bac
 <h4 data-start="973" data-end="999">1.2 Component Diagram</h4>
 <p data-start="1000" data-end="1171">This diagram represents the <strong data-start="1028" data-end="1048">software modules</strong> and their dependency relationships.<br data-start="1084" data-end="1087">
 Each component should include its name and a short description of its functionality.</p>
-<img width="1157" height="732" alt="Captura de pantalla 2025-10-16 003917" src="https://github.com/user-attachments/assets/df6f1f75-4963-43de-ba6b-f7d0f6df3e12" />
+<img width="1850" height="427" alt="image" src="https://github.com/user-attachments/assets/40ffb839-9d73-4037-951e-b7f005ea8d82" />
 
 <p data-start="1186" data-end="1204"><strong data-start="1186" data-end="1202">Description:</strong></p>
 <html>
