@@ -26,11 +26,18 @@ Modules are now more defined, highlighting responsibilities, dependencies, and n
 <p data-start="1745" data-end="1763"><strong data-start="1745" data-end="1761">Description:</strong></p>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Component | Description
--- | --
-Frontend (Next.js) | Provides the user interface, handles navigation, and displays recommendations dynamically.
-Backend API (Django) | Central logic processor managing requests, AI integration, and data validation.
-Database (PostgreSQL) | Stores users, preferences, recommendations, and feedback data.
-AI Integration (OpenAI API) | Generates personalized travel suggestions using natural language input.
+This diagram represents the logical structure of Destina, showing how its main subsystems interact.
+It highlights the following key layers:
+
+Website Subsystem: Handles user sessions, authentication, and the interface that sends and receives data.
+
+Recommendation Core: Processes user input, profiles preferences, and generates recommendations.
+
+AI Integration: Connects to the AI Recommendation API, transforming natural language into structured insights.
+
+User Management: Manages user profiles and analytics.
+
+External Services (Future): Provides potential integrations with booking and geolocation APIs.
 
 </div></div>
 <blockquote data-start="2259" data-end="2365">
