@@ -88,7 +88,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 **Where:** Filters at top, property cards grid below.  
 **How:** User applies filters, views matching results, clicks a property for details.
 
-##5.1 . Property Details View
+#5.1 . Property Details View
 
 **What:** Image carousel, title, description, price/night, amenities, and “Book Now” button.  
 **Where:** Carousel at top, info section left, booking card right.  
@@ -96,7 +96,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 
 ---
 
-### 7. Create Reservation View
+### 6. Create Reservation View
 ![Create Reservation View](https://github.com/user-attachments/assets/810f721a-c6cc-4382-a820-87bde30aef31)
 
 **What:**  
@@ -112,7 +112,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 
 ---
 
-### 8. User Profile View
+### 7. User Profile View
 ![User Profile View](https://github.com/user-attachments/assets/a452fd96-22b8-4bd5-a335-bfc1a7bb3be0)
 
 **What:** User info (name, email), “My Reservations” list.  
@@ -121,7 +121,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 
 ---
 
-### 9. Chat View
+### 8. Chat View
 ![Chat View](https://github.com/user-attachments/assets/8dc1a9e0-80bd-466f-bfea-97949cfad1cf)
 
 **What:**  
@@ -136,7 +136,7 @@ Header with “Messages” title, message thread (sender/receiver), timestamps, 
 
 ---
 
-### 10. Search/Filters Component
+### 9. Search/Filters Component
 ![Filters Component](https://github.com/user-attachments/assets/bc9e2e50-3b96-4e72-96ae-862870b23e33)
 
 **What:** Search input, price range slider, category checkboxes, location filter, and “Apply Filters” button.  
