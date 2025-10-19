@@ -46,7 +46,9 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 1. Login View
-![Login View](upload://9740bdf0-977d-469d-bb51-a66db03e7661.jpg)
+![Login View](
+![Imagen de WhatsApp 2025-10-19 a las 14 11 04_d8c082dd](https://github.com/user-attachments/assets/7f20ef8d-3824-43d9-b9bf-6924760c6fc8)
+)
 
 **What:** Email input, password input, login button, signup link.  
 **Where:** Centered card; email field at top, password below, button below that, signup link at bottom.  
@@ -55,7 +57,9 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 2. Signup View
-![Signup View](upload://b41aeba8-ecf1-4c19-b569-cd9676e204d8.jpg)
+![Signup View](
+![Imagen de WhatsApp 2025-10-19 a las 14 11 10_6b13b522](https://github.com/user-attachments/assets/054093a2-2837-4a8e-affb-8021114ded40)
+)
 
 **What:** Full name, email, password fields, register button, login link.  
 **Where:** Centered card; name → email → password → register button → login link.  
@@ -64,7 +68,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 3. List Destinations View
-![List Destinations View](upload://efe0905d-33d8-40ab-8150-275a8bfe5850.jpg)
+![List Destinations View](![Imagen de WhatsApp 2025-10-19 a las 14 11 57_933c1c9b](https://github.com/user-attachments/assets/f995b56f-b20a-4e0b-bf61-f6822b1450ef))
 
 **What:** Search bar, filter controls, grid of destination cards (image, title, location, price, rating).  
 **Where:** Header with search bar and filters; grid layout (3–4 columns desktop, 1–2 mobile).  
@@ -73,7 +77,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 4. Destination Details View
-![Destination Details](upload://deee3eb7-c483-44fa-92bb-37e50d9caa91.jpg)
+![Destination Details](![Imagen de WhatsApp 2025-10-19 a las 14 12 26_0f8abdde](https://github.com/user-attachments/assets/194c9609-49cc-46a1-a358-27b9fa1c2d58))
 
 **What:** Large destination image, title, description, location, rating, and list of available properties.  
 **Where:** Hero section at top (image + title + info), properties grid below.  
