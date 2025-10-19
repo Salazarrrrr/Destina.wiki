@@ -100,7 +100,7 @@ Supports future scalability for analytics, AI-driven recommendations, and real-t
 <h2 data-start="2990" data-end="3011">2. Corporate Image</h2>
 <p data-start="3013" data-end="3180">The <em data-start="3017" data-end="3026">Destina</em> brand aims to convey <strong data-start="3048" data-end="3085">trust, simplicity, and innovation</strong> in digital travel planning.<br data-start="3113" data-end="3116">
 This section defines the key elements of the project’s identity.</p>
-<img width="925" height="579" alt="image" src="https://github.com/user-attachments/assets/3746447f-282e-4f0e-81b3-477d5d129155" />
+<img width="925" height="379" alt="image" src="https://github.com/user-attachments/assets/3746447f-282e-4f0e-81b3-477d5d129155" />
 <h2 data-start="2990" data-end="3011">2. project management</h2>
 
 
