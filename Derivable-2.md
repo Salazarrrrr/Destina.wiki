@@ -1,9 +1,9 @@
-## Deliverable 2: Solution Design + Functionality Preview
+# Deliverable 2: Solution Design + Functionality Preview
 
-### 1. Architecture & Data
+## 1. Architecture & Data
 ---
 
-#### 1.1 Deployment Diagram
+### 1.1 Deployment Diagram
 This diagram represents the system’s infrastructure, showing the **physical and logical nodes** (frontend, backend, database, and network).  
 It specifies the **technologies used in each component**, such as programming languages, frameworks, or versions.
 
@@ -14,7 +14,7 @@ Communication between components occurs through secure **HTTPS** connections bet
 
 ---
 
-#### 1.2 Component Diagram
+### 1.2 Component Diagram
 ![Component Diagram](https://github.com/user-attachments/assets/40ffb839-9d73-4037-951e-b7f005ea8d82)
 
 | Component | Description |
@@ -25,7 +25,7 @@ Communication between components occurs through secure **HTTPS** connections bet
 
 ---
 
-#### 1.3 Data Model
+### 1.3 Data Model
 ![Data Model](https://github.com/user-attachments/assets/a99af052-ac8b-425c-a1e5-0a253a316d9e)
 
 **Main Entities**
@@ -46,9 +46,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 1. Login View
-![Login View](
-![Imagen de WhatsApp 2025-10-19 a las 14 11 04_d8c082dd](https://github.com/user-attachments/assets/7f20ef8d-3824-43d9-b9bf-6924760c6fc8)
-)
+![Login View](https://github.com/user-attachments/assets/7f20ef8d-3824-43d9-b9bf-6924760c6fc8)
 
 **What:** Email input, password input, login button, signup link.  
 **Where:** Centered card; email field at top, password below, button below that, signup link at bottom.  
@@ -57,9 +55,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 2. Signup View
-![Signup View](
-![Imagen de WhatsApp 2025-10-19 a las 14 11 10_6b13b522](https://github.com/user-attachments/assets/054093a2-2837-4a8e-affb-8021114ded40)
-)
+![Signup View](https://github.com/user-attachments/assets/054093a2-2837-4a8e-affb-8021114ded40)
 
 **What:** Full name, email, password fields, register button, login link.  
 **Where:** Centered card; name → email → password → register button → login link.  
@@ -68,7 +64,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 3. List Destinations View
-![List Destinations View](![Imagen de WhatsApp 2025-10-19 a las 14 11 57_933c1c9b](https://github.com/user-attachments/assets/f995b56f-b20a-4e0b-bf61-f6822b1450ef))
+![List Destinations View](https://github.com/user-attachments/assets/f995b56f-b20a-4e0b-bf61-f6822b1450ef)
 
 **What:** Search bar, filter controls, grid of destination cards (image, title, location, price, rating).  
 **Where:** Header with search bar and filters; grid layout (3–4 columns desktop, 1–2 mobile).  
@@ -77,7 +73,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 4. Destination Details View
-![Destination Details](![Imagen de WhatsApp 2025-10-19 a las 14 12 26_0f8abdde](https://github.com/user-attachments/assets/194c9609-49cc-46a1-a358-27b9fa1c2d58))
+![Destination Details](https://github.com/user-attachments/assets/194c9609-49cc-46a1-a358-27b9fa1c2d58)
 
 **What:** Large destination image, title, description, location, rating, and list of available properties.  
 **Where:** Hero section at top (image + title + info), properties grid below.  
@@ -86,7 +82,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 5. List Properties View
-![List Properties View](![Imagen de WhatsApp 2025-10-19 a las 14 12 53_a0dfb375](https://github.com/user-attachments/assets/c21e6dd7-48af-461e-a1cf-039ac8175fd6))
+![List Properties View](https://github.com/user-attachments/assets/c21e6dd7-48af-461e-a1cf-039ac8175fd6)
 
 **What:** Filter bar (price range, amenities), grid of property cards.  
 **Where:** Filters at top, property cards grid below.  
@@ -95,7 +91,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 6. Property Details View
-![Property Details](upload://493a0fd1-bc55-4c01-8368-a85b525ec227.jpg)
+![Property Details](https://github.com/user-attachments/assets/89a1fa09-4dd8-48ff-9f85-9c89d3d11a17)
 
 **What:** Image carousel, title, description, price/night, amenities, and “Book Now” button.  
 **Where:** Carousel at top, info section left, booking card right.  
@@ -103,8 +99,8 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 
 ---
 
-### 7. Create Reservation View 
-![Create Reservation View](![Imagen de WhatsApp 2025-10-19 a las 14 35 06_7ba91ea3](https://github.com/user-attachments/assets/810f721a-c6cc-4382-a820-87bde30aef31))
+### 7. Create Reservation View
+![Create Reservation View](https://github.com/user-attachments/assets/810f721a-c6cc-4382-a820-87bde30aef31)
 
 **What:**  
 - **Left:** Property summary (title, description, price/night).  
@@ -120,9 +116,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 8. User Profile View
-![User Profile View](
-![Imagen de WhatsApp 2025-10-19 a las 14 26 49_8c80cc1a](https://github.com/user-attachments/assets/a452fd96-22b8-4bd5-a335-bfc1a7bb3be0)
-)
+![User Profile View](https://github.com/user-attachments/assets/a452fd96-22b8-4bd5-a335-bfc1a7bb3be0)
 
 **What:** User info (name, email), “My Reservations” list.  
 **Where:** Top section (user info), below that — list of reservations.  
@@ -131,7 +125,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 9. Chat View
-![Chat View](![Imagen de WhatsApp 2025-10-19 a las 14 35 14_eca21ed0](https://github.com/user-attachments/assets/8dc1a9e0-80bd-466f-bfea-97949cfad1cf))
+![Chat View](https://github.com/user-attachments/assets/8dc1a9e0-80bd-466f-bfea-97949cfad1cf)
 
 **What:**  
 Header with “Messages” title, message thread (sender/receiver), timestamps, input field, send button.  
@@ -146,7 +140,7 @@ Header with “Messages” title, message thread (sender/receiver), timestamps, 
 ---
 
 ### 10. Search/Filters Component
-![Imagen de WhatsApp 2025-10-19 a las 14 27 49_b6076361](https://github.com/user-attachments/assets/bc9e2e50-3b96-4e72-96ae-862870b23e33)
+![Filters Component](https://github.com/user-attachments/assets/bc9e2e50-3b96-4e72-96ae-862870b23e33)
 
 **What:** Search input, price range slider, category checkboxes, location filter, and “Apply Filters” button.  
 **Where:** Sidebar (desktop) or collapsible sheet (mobile), stacked vertically.  
@@ -154,13 +148,104 @@ Header with “Messages” title, message thread (sender/receiver), timestamps, 
 
 ---
 
-## 3. Project Management
+### 🔗 Functional Requirements Association (What / Where / How)
+
+Below is how each designed view connects to the **functional (FR)** and **non-functional (UR)** requirements.
+
 ---
 
-| Member | Role | Responsibilities |
-|---------|------|------------------|
-| **Esteban Salazar** | Frontend Developer | Develops landing page and UI using Next.js; ensures responsiveness and component structure. |
-| **Emmanuel Castañeda** | Backend Developer | Implements Django API, manages endpoints, and integrates frontend-backend communication. |
-| **Samuel Daza** | Database Engineer | Designs and manages the relational data model; ensures schema consistency. |
-| **Daniel Viana** | AI Integration Specialist | Handles OpenAI API connection and recommendation logic. |
-| **Jean Paul Guillot** | Project Manager / Documenter | Oversees progress, documentation, and team coordination. |
+#### **Login View**
+🟢 **Related to:** UR01 – Carga rápida del contenido  
+
+**What:** Login fields to access the system.  
+**Where:** Centered card optimized for fast loading.  
+**How:** Validates credentials via API and redirects to Home; uses optimized rendering per UR01.
+
+---
+
+#### **Signup View**
+🟢 **Related to:** FR07 – Sugerencia de destinos según presupuesto  
+
+**What:** Registration form for new users.  
+**Where:** Center card for user onboarding.  
+**How:** Creates user record and initializes profile preferences used later for destination suggestions (FR07).
+
+---
+
+#### **List Destinations View**
+🟢 **Related to:** FR03 – Recomendaciones rápidas y confiables, FR07 – Búsqueda básica por destino y presupuesto  
+
+**What:** Destination grid with filters and search.  
+**Where:** Search bar at top, responsive grid below.  
+**How:** Dynamically filters results and fetches recommendations based on user input.
+
+---
+
+#### **Destination Details View**
+🟢 **Related to:** FR07 – Sugerencia de destinos según presupuesto, FR11 – Historial de búsquedas anteriores  
+
+**What:** Destination details and properties.  
+**Where:** Hero image top, details and properties below.  
+**How:** Saves viewed destinations in user history (FR11) and suggests related ones (FR07).
+
+---
+
+#### **List Properties View**
+🟢 **Related to:** FR08 – Filtrado por intereses personales, FR07 – Búsqueda básica por destino y presupuesto  
+
+**What:** Property cards and filters.  
+**Where:** Filters bar on top, grid layout below.  
+**How:** Displays filtered results by interests (FR08) and price range (FR07).
+
+---
+
+#### **Property Details View**
+🟢 **Related to:** FR06 – Guardar lugares favoritos, FR07 – Sugerencia de destinos según presupuesto  
+
+**What:** Property info and booking button.  
+**Where:** Carousel at top, info and booking on sides.  
+**How:** Allows favoriting a property (FR06) and shows similar suggestions (FR07).
+
+---
+
+#### **Create Reservation View**
+🟢 **Related to:** FR07 – Detailed Expense Breakdown, FR15 – Share Travel Plans  
+
+**What:** Reservation form and price summary.  
+**Where:** Two-column layout (desktop) or stacked (mobile).  
+**How:** Calculates total price automatically and lets users share plans after confirming.
+
+---
+
+#### **User Profile View**
+🟢 **Related to:** FR11 – Historial de búsquedas anteriores, FR15 – Planificación para viajes en grupo  
+
+**What:** User info and reservation list.  
+**Where:** Profile info top, reservations below.  
+**How:** Displays previous searches and allows accessing shared/group plans.
+
+---
+
+#### **Chat View**
+🟢 **Related to:** FR15 – Share Travel Plans, FR13 – Lead Capture Form  
+
+**What:** Messaging interface with input and send options.  
+**Where:** Full-page layout with header, chat area, and bottom input.  
+**How:** Enables travel coordination between users and message persistence per FR15.
+
+---
+
+#### **Search/Filters Component**
+🟢 **Related to:** FR07 – Búsqueda básica por destino y presupuesto, FR08 – Filtrado por intereses personales  
+
+**What:** Search controls and filters.  
+**Where:** Sidebar or mobile modal.  
+**How:** Filters results live according to selected options.
+
+---
+
+#### **Performance & Responsiveness**
+🟢 **Related to:** UR01 – Carga rápida del contenido, FR10 – Diseño responsive  
+
+**What:** Optimized app performance and adaptability.  
+**Where
