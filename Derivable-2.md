@@ -1,68 +1,158 @@
-<html>
-<body>
-<!--StartFragment--><h2 data-start="353" data-end="413">Deliverable 2: Solution Design + Functionality Preview</h2>
-<h3 data-start="415" data-end="441">1. Architecture &amp; Data</h3>
-<hr data-start="443" data-end="446">
-<h4 data-start="448" data-end="475">1.1 Deployment Diagram</h4>
-<p data-start="476" data-end="729">This diagram represents the system’s infrastructure, showing the physical and logical nodes (frontend, backend, database, and network).<br data-start="611" data-end="614">
-It specifies the <strong data-start="631" data-end="670">technologies used in each component</strong>, such as programming languages, frameworks, or versions.</p>
-<img width="1237" height="730" alt="Captura de pantalla 2025-10-16 003441" src="https://github.com/user-attachments/assets/89d21c68-3ca1-4e41-b3a1-4f0097c652f9" />
+## Deliverable 2: Solution Design + Functionality Preview
 
-This diagram illustrates the system’s physical and logical architecture, detailing how Destina operates across multiple devices and environments.
-It shows the interaction between client devices (PC and mobile) and the cloud-based server, which hosts all application components.
-The server environment runs on Linux and includes modules such as User Management, Recommendations, Destinations, and Plans, all built with Django and the Django REST Framework.
-Communication between components occurs through secure HTTPS connections, ensuring confidentiality between the client, server, and external services like AI APIs and Map/Booking APIs.
-<h4 data-start="973" data-end="999">1.2 Component Diagram</h4>
-<p data-start="1000" data-end="1171">This diagram represents the <strong data-start="1028" data-end="1048">software modules</strong> and their dependency relationships.<br data-start="1084" data-end="1087">
-Each component should include its name and a short description of its functionality.</p>
-<img width="1850" height="427" alt="image" src="https://github.com/user-attachments/assets/40ffb839-9d73-4037-951e-b7f005ea8d82" />
+### 1. Architecture & Data
+---
 
-<p data-start="1186" data-end="1204"><strong data-start="1186" data-end="1202">Description:</strong></p>
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Component | Description
--- | --
-Frontend (Next.js) | Provides the user interface where travelers interact with the system and input their travel preferences.
-Backend API (Django REST Framework) | Processes client requests, manages business logic, and communicates with the database.
-Database (PostgreSQL) | Stores all user information, preferences, travel histories, and generated recommendations.
+#### 1.1 Deployment Diagram
+This diagram represents the system’s infrastructure, showing the **physical and logical nodes** (frontend, backend, database, and network).  
+It specifies the **technologies used in each component**, such as programming languages, frameworks, or versions.
 
-</body></html><!--EndFragment-->
-</body>
-</html></div></div>
-<hr data-start="1498" data-end="1501">
-<h4 data-start="1503" data-end="1522">1.3 Data Model</h4>
-<p data-start="1523" data-end="1662">The <strong data-start="1527" data-end="1558">Relational Data Model (RDS)</strong> defines the structure of the database, including tables, attributes, primary keys, and relationships.</p>
-<img width="982" height="440" alt="Captura de pantalla 2025-10-16 004019" src="https://github.com/user-attachments/assets/a99af052-ac8b-425c-a1e5-0a253a316d9e" />
-<h2Descripción/h2>
-The Entity-Relationship Diagram (ERD) represents the database schema for Destina, defining entities and relationships that support user interaction and recommendation storage.
-Main entities include:
+![Deployment Diagram](https://github.com/user-attachments/assets/89d21c68-3ca1-4e41-b3a1-4f0097c652f9)
 
-User: Stores user credentials and registration details.
+The server environment runs on **Linux** and includes modules such as **User Management**, **Recommendations**, **Destinations**, and **Plans**, all built with **Django REST Framework**.  
+Communication between components occurs through secure **HTTPS** connections between the client, server, and external APIs (AI, Maps, Booking).
 
-Destination: Contains information about destinations recommended by the system.
+---
 
-Recommendation: Links users to AI-generated travel suggestions.
+#### 1.2 Component Diagram
+![Component Diagram](https://github.com/user-attachments/assets/40ffb839-9d73-4037-951e-b7f005ea8d82)
 
-Review: Allows users to rate and comment on destinations.
+| Component | Description |
+|------------|--------------|
+| **Frontend (Next.js)** | Provides the user interface where travelers interact with the system and input their travel preferences. |
+| **Backend API (Django REST Framework)** | Processes client requests, manages business logic, and communicates with the database. |
+| **Database (PostgreSQL)** | Stores all user information, preferences, travel histories, and generated recommendations. |
 
-Favorite: Records destinations marked as favorites by users.
+---
 
-Utility: Supports extra features such as historical or analytical data.
+#### 1.3 Data Model
+![Data Model](https://github.com/user-attachments/assets/a99af052-ac8b-425c-a1e5-0a253a316d9e)
 
-<h2 data-start="2990" data-end="3011">2. project management</h2>
+**Main Entities**
+- **User:** Stores user credentials and registration details.  
+- **Destination:** Information about destinations recommended by the system.  
+- **Recommendation:** Links users to AI-generated travel suggestions.  
+- **Review:** Allows users to rate and comment on destinations.  
+- **Favorite:** Stores user-marked favorite destinations.  
+- **Utility:** Supports extra features (historical or analytical data).
 
+---
 
-<!--StartFragment--><html><head>
-Member | Role | Responsibilities
--- | -- | --
-Esteban Salazar | Frontend Developer | Develops the landing page and user interface using Next.js; ensures responsiveness and component organization.
-Emmanuel Castañeda | Backend Developer | Implements the Django API, manages endpoints, and integrates frontend-backend communication.
-Samuel Daza | Database Engineer | Designs and manages the relational data model; ensures database connectivity and schema consistency.
-Daniel Viana | AI Integration Specialist | Manages connection with the OpenAI API, tests data requests, and implements initial recommendation logic.
-Jean Paul Guillot | Project Manager / Documenter | Organizes team progress in Trello, maintains the Wiki documentation, and ensures alignment between roles.
+## 2. Mockups & Views
 
-</head><body><!--EndFragment-->
+The following mockups visually represent each screen of the **Destina** web application.  
+Each view answers: **What?** (what is displayed), **Where?** (layout position), and **How?** (user interaction).
 
-</body>
-</html>
+---
+
+### 1. Login View
+![Login View](upload://9740bdf0-977d-469d-bb51-a66db03e7661.jpg)
+
+**What:** Email input, password input, login button, signup link.  
+**Where:** Centered card; email field at top, password below, button below that, signup link at bottom.  
+**How:** User enters credentials, clicks “Enter,” and is redirected to Home on success or shown an error toast on failure.
+
+---
+
+### 2. Signup View
+![Signup View](upload://b41aeba8-ecf1-4c19-b569-cd9676e204d8.jpg)
+
+**What:** Full name, email, password fields, register button, login link.  
+**Where:** Centered card; name → email → password → register button → login link.  
+**How:** User fills form, clicks “Register,” creates a new profile in the database, redirects to Home, and auto-confirms email.
+
+---
+
+### 3. List Destinations View
+![List Destinations View](upload://efe0905d-33d8-40ab-8150-275a8bfe5850.jpg)
+
+**What:** Search bar, filter controls, grid of destination cards (image, title, location, price, rating).  
+**Where:** Header with search bar and filters; grid layout (3–4 columns desktop, 1–2 mobile).  
+**How:** User searches/filters destinations, clicks a card to view details → navigates to `/destinations/:id`.
+
+---
+
+### 4. Destination Details View
+![Destination Details](upload://deee3eb7-c483-44fa-92bb-37e50d9caa91.jpg)
+
+**What:** Large destination image, title, description, location, rating, and list of available properties.  
+**Where:** Hero section at top (image + title + info), properties grid below.  
+**How:** User views details, scrolls to see properties, clicks property card → navigates to `/properties/:id`.
+
+---
+
+### 5. List Properties View
+![List Properties View](upload://fb950b93-713b-4c45-b31c-9cdc33dafbd9.jpg)
+
+**What:** Filter bar (price range, amenities), grid of property cards.  
+**Where:** Filters at top, property cards grid below.  
+**How:** User applies filters, views matching results, clicks a property for details.
+
+---
+
+### 6. Property Details View
+![Property Details](upload://493a0fd1-bc55-4c01-8368-a85b525ec227.jpg)
+
+**What:** Image carousel, title, description, price/night, amenities, and “Book Now” button.  
+**Where:** Carousel at top, info section left, booking card right.  
+**How:** User clicks “Book Now” → navigates to `/reservations/create/:propertyId`.
+
+---
+
+### 7. Create Reservation View *(New Mockup)*
+![Create Reservation View](upload://6335de77-43a4-4a3e-b5ff-d9b896806c03.jpg)
+
+**What:**  
+- **Left:** Property summary (title, description, price/night).  
+- **Right:** Reservation form (check-in/out calendars, guests input, price summary, confirm button).  
+
+**Where:** Two-column layout (desktop) / stacked (mobile).  
+**How:**  
+1. User selects dates and guest count.  
+2. System auto-calculates total (nights × rate).  
+3. User clicks “Confirm Reservation” → record inserted in database → redirects to profile.  
+4. Shows loading state while submitting and error toast if validation fails.
+
+---
+
+### 8. User Profile View
+![User Profile View](upload://e78dc00b-0b2e-4101-a978-a716f82c9038.jpg)
+
+**What:** User info (name, email), “My Reservations” list.  
+**Where:** Top section (user info), below that — list of reservations.  
+**How:** User views their reservations, edits profile, or clicks a booking to see more details.
+
+---
+
+### 9. Chat View *(New Mockup)*
+![Chat View](upload://3dc2a915-08ca-4ba9-aead-9c68d5a69b13.jpg)
+
+**What:**  
+Header with “Messages” title, message thread (sender/receiver), timestamps, input field, send button.  
+**Where:** Full-height layout: header → messages area → fixed input bar at bottom.  
+**How:**  
+- User scrolls through chat history (auto-scrolls to newest).  
+- Types message, presses Enter or clicks send.  
+- Message saves to database and appears in real time.  
+- Messages align left/right by sender.  
+- Timestamps display in local time (HH:mm).
+
+---
+
+### 10. Search/Filters Component
+**What:** Search input, price range slider, category checkboxes, location filter, and “Apply Filters” button.  
+**Where:** Sidebar (desktop) or collapsible sheet (mobile), stacked vertically.  
+**How:** User adjusts filters and clicks “Apply” → results update dynamically.
+
+---
+
+## 3. Project Management
+---
+
+| Member | Role | Responsibilities |
+|---------|------|------------------|
+| **Esteban Salazar** | Frontend Developer | Develops landing page and UI using Next.js; ensures responsiveness and component structure. |
+| **Emmanuel Castañeda** | Backend Developer | Implements Django API, manages endpoints, and integrates frontend-backend communication. |
+| **Samuel Daza** | Database Engineer | Designs and manages the relational data model; ensures schema consistency. |
+| **Daniel Viana** | AI Integration Specialist | Handles OpenAI API connection and recommendation logic. |
+| **Jean Paul Guillot** | Project Manager / Documenter | Oversees progress, documentation, and team coordination. |
