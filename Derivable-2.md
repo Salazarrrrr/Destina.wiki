@@ -86,7 +86,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 5. List Properties View
-![List Properties View](upload://fb950b93-713b-4c45-b31c-9cdc33dafbd9.jpg)
+![List Properties View](![Imagen de WhatsApp 2025-10-19 a las 14 12 53_a0dfb375](https://github.com/user-attachments/assets/c21e6dd7-48af-461e-a1cf-039ac8175fd6))
 
 **What:** Filter bar (price range, amenities), grid of property cards.  
 **Where:** Filters at top, property cards grid below.  
@@ -103,8 +103,8 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 
 ---
 
-### 7. Create Reservation View *(New Mockup)*
-![Create Reservation View](upload://6335de77-43a4-4a3e-b5ff-d9b896806c03.jpg)
+### 7. Create Reservation View 
+![Create Reservation View](![Imagen de WhatsApp 2025-10-19 a las 14 35 06_7ba91ea3](https://github.com/user-attachments/assets/810f721a-c6cc-4382-a820-87bde30aef31))
 
 **What:**  
 - **Left:** Property summary (title, description, price/night).  
@@ -120,7 +120,9 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 ---
 
 ### 8. User Profile View
-![User Profile View](upload://e78dc00b-0b2e-4101-a978-a716f82c9038.jpg)
+![User Profile View](
+![Imagen de WhatsApp 2025-10-19 a las 14 26 49_8c80cc1a](https://github.com/user-attachments/assets/a452fd96-22b8-4bd5-a335-bfc1a7bb3be0)
+)
 
 **What:** User info (name, email), “My Reservations” list.  
 **Where:** Top section (user info), below that — list of reservations.  
@@ -128,8 +130,8 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 
 ---
 
-### 9. Chat View *(New Mockup)*
-![Chat View](upload://3dc2a915-08ca-4ba9-aead-9c68d5a69b13.jpg)
+### 9. Chat View
+![Chat View](![Imagen de WhatsApp 2025-10-19 a las 14 35 14_eca21ed0](https://github.com/user-attachments/assets/8dc1a9e0-80bd-466f-bfea-97949cfad1cf))
 
 **What:**  
 Header with “Messages” title, message thread (sender/receiver), timestamps, input field, send button.  
@@ -144,6 +146,8 @@ Header with “Messages” title, message thread (sender/receiver), timestamps, 
 ---
 
 ### 10. Search/Filters Component
+![Imagen de WhatsApp 2025-10-19 a las 14 27 49_b6076361](https://github.com/user-attachments/assets/bc9e2e50-3b96-4e72-96ae-862870b23e33)
+
 **What:** Search input, price range slider, category checkboxes, location filter, and “Apply Filters” button.  
 **Where:** Sidebar (desktop) or collapsible sheet (mobile), stacked vertically.  
 **How:** User adjusts filters and clicks “Apply” → results update dynamically.
