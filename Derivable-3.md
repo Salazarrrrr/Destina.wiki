@@ -101,9 +101,9 @@ Supports future scalability for analytics, AI-driven recommendations, and real-t
 <p data-start="3013" data-end="3180">The <em data-start="3017" data-end="3026">Destina</em> brand aims to convey <strong data-start="3048" data-end="3085">trust, simplicity, and innovation</strong> in digital travel planning.<br data-start="3113" data-end="3116">
 This section defines the key elements of the project’s identity.</p>
 <img width="925" height="479" alt="image" src="https://github.com/user-attachments/assets/3746447f-282e-4f0e-81b3-477d5d129155" />
-<img width="1294" height="100" alt="image" src="https://github.com/user-attachments/assets/7fb7699a-62cc-42dd-8fe0-9bc67ec3d93d" />
-<img width="1419" height="528" alt="image" src="https://github.com/user-attachments/assets/0ebef0fc-1203-4dad-9c4c-335f9a32bdde" />
-<img width="1339" height="545" alt="image" src="https://github.com/user-attachments/assets/abdae352-37bd-4add-b10c-5216a91be527" />
+<img width="925" height="65" alt="image" src="https://github.com/user-attachments/assets/7fb7699a-62cc-42dd-8fe0-9bc67ec3d93d" />
+<img width="925" height="428" alt="image" src="https://github.com/user-attachments/assets/0ebef0fc-1203-4dad-9c4c-335f9a32bdde" />
+<img width="925" height="445" alt="image" src="https://github.com/user-attachments/assets/abdae352-37bd-4add-b10c-5216a91be527" />
 
 <h2 data-start="2990" data-end="3011">2. project management</h2>
 
