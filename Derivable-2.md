@@ -88,10 +88,7 @@ Each view answers: **What?** (what is displayed), **Where?** (layout position), 
 **Where:** Filters at top, property cards grid below.  
 **How:** User applies filters, views matching results, clicks a property for details.
 
----
-
-### 6. Property Details View
-![Property Details](https://github.com/user-attachments/assets/89a1fa09-4dd8-48ff-9f85-9c89d3d11a17)
+##5.1 . Property Details View
 
 **What:** Image carousel, title, description, price/night, amenities, and “Book Now” button.  
 **Where:** Carousel at top, info section left, booking card right.  
