@@ -251,8 +251,12 @@ Below is how each designed view connects to the **functional (FR)** and **non-fu
 
 ### **Video reporte**
 
+**Video reuniones semanales**
 https://youtu.be/upmZsSDPZks
 
 **Video retrospectiva**
 https://youtu.be/da_UIfi3-eU
+
+**Video pitch**
+https://www.youtube.com/watch?v=2TWzdN4WVNw
 
