@@ -117,23 +117,15 @@ Samuel Daza | Database Engineer | Optimizes queries, ensures data persistence, a
 Daniel Viana | AI Integration Specialist | Integrates ChatGPT with Django API, handles prompt engineering and model fine-tuning for results.
 Jean Paul Guillot | Project Manager / QA | Coordinates testing sessions, ensures documentation delivery, and oversees final integration of components.
 
-</body></html><!--EndFragment-->
+----
 
-<h2>Videos</h2>
-<ul>
-  <li>
-    <a href="https://youtu.be/0u5dDU6vEmE" target="_blank">
-      https://youtu.be/0u5dDU6vEmE
-    </a>
-  </li>
-  <li>
-    <a href="https://youtu.be/4E-KeS585_4" target="_blank">
-      https://youtu.be/4E-KeS585_4
-    </a>
-  </li>
-</ul>
+### **Video reporte**
+
+**Video reuniones semanales**
+https://youtu.be/0u5dDU6vEmE
+
+**Video retrospectiva**
+https://www.youtube.com/watch?v=4E-KeS585_4
+
 **Video pitch**
 https://youtu.be/UpCSSoahmxo
-
-</body>
-</html>
