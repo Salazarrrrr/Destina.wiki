@@ -132,6 +132,8 @@ Jean Paul Guillot | Project Manager / QA | Coordinates testing sessions, ensures
     </a>
   </li>
 </ul>
+** Video pitch **
+https://youtu.be/UpCSSoahmxo
 
 </body>
 </html>
