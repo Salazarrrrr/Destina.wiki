@@ -130,7 +130,6 @@ Jean Paul Guillot | Project Manager / QA | Coordinates testing sessions, ensures
     <a href="https://youtu.be/4E-KeS585_4" target="_blank">
       https://youtu.be/4E-KeS585_4
     </a>
-    <span> (es para GitHub)</span>
   </li>
 </ul>
 
