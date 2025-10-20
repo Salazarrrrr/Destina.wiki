@@ -119,5 +119,9 @@ Jean Paul Guillot | Project Manager / QA | Coordinates testing sessions, ensures
 
 </body></html><!--EndFragment-->
 
+
 </body>
 </html>
+### ** Videos **
+https://youtu.be/0u5dDU6vEmE
+https://youtu.be/4E-KeS585_4
