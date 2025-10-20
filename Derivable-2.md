@@ -251,5 +251,8 @@ Below is how each designed view connects to the **functional (FR)** and **non-fu
 
 ### **Video reporte**
 
+https://youtu.be/upmZsSDPZks
+
+**Video retrospectiva**
 https://youtu.be/da_UIfi3-eU
 
