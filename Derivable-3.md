@@ -119,9 +119,20 @@ Jean Paul Guillot | Project Manager / QA | Coordinates testing sessions, ensures
 
 </body></html><!--EndFragment-->
 
+<h2>Videos</h2>
+<ul>
+  <li>
+    <a href="https://youtu.be/0u5dDU6vEmE" target="_blank">
+      https://youtu.be/0u5dDU6vEmE
+    </a>
+  </li>
+  <li>
+    <a href="https://youtu.be/4E-KeS585_4" target="_blank">
+      https://youtu.be/4E-KeS585_4
+    </a>
+    <span> (es para GitHub)</span>
+  </li>
+</ul>
 
 </body>
 </html>
-### ** Videos **
-https://youtu.be/0u5dDU6vEmE
-https://youtu.be/4E-KeS585_4
