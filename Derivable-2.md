@@ -246,3 +246,10 @@ Below is how each designed view connects to the **functional (FR)** and **non-fu
 
 **What:** Optimized app performance and adaptability.  
 **Where
+
+———
+
+### **Video reporte**
+
+https://youtu.be/da_UIfi3-eU
+
