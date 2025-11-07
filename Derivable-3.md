@@ -8,7 +8,9 @@ It includes improvements made after previous iterations and provides visual evid
 <h3 data-start="637" data-end="663">1.1 Deployment Diagram</h3>
 <p data-start="664" data-end="888">This updated diagram refines the infrastructure defined in Deliverable 2.<br data-start="737" data-end="740">
 It includes new nodes and configurations that reflect the <strong data-start="798" data-end="835">current implementation of the MVP</strong>, with details of the technologies and versions used.</p>
-<img width="1237" height="730" alt="Captura de pantalla 2025-10-16 003441" src="https://github.com/user-attachments/assets/e4606841-7eda-4b3e-99ad-c704459a0d73" />
+
+<img width="2143" height="751" alt="Despliegue drawio (2)" src="https://github.com/user-attachments/assets/e4bf5093-809d-47d6-baae-20096b441919" />
+
 This diagram illustrates the system’s physical and logical architecture, detailing how Destina operates across multiple devices and environments.
 It shows the interaction between client devices (PC and mobile) and the cloud-based server, which hosts all application components.
 The server environment runs on Linux and includes modules such as User Management, Recommendations, Destinations, and Plans, all built with Django and the Django REST Framework.
@@ -21,7 +23,9 @@ Communication between components occurs through secure HTTPS connections, ensuri
 <h3 data-start="1483" data-end="1508">1.2 Component Diagram</h3>
 <p data-start="1509" data-end="1730">This component diagram illustrates refinements in <em data-start="1559" data-end="1568">Destina</em>’s software structure.<br data-start="1590" data-end="1593">
 Modules are now more defined, highlighting responsibilities, dependencies, and new features such as API integration and data persistence.</p>
-<img width="1157" height="732" alt="Captura de pantalla 2025-10-16 003917" src="https://github.com/user-attachments/assets/394eec55-7048-4263-b93a-db1a4290b428" />
+
+<img width="691" height="378" alt="Componentes_P1 drawio" src="https://github.com/user-attachments/assets/6ff3a69b-aab8-4f96-a505-7f9d0274f03f" />
+
 
 <p data-start="1745" data-end="1763"><strong data-start="1745" data-end="1761">Description:</strong></p>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
