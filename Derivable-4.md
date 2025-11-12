@@ -8,11 +8,12 @@ Below are the functional requirements defined in *Deliverable 1* and their imple
 
 | Requirement ID | Description | Developed | Sprint |
 |----------------|--------------|------------|---------|
-| FR01 | The system must allow users to enter a free-text travel description. | Yes | 1 |
-| FR02 | The system must send the user's description to the AI API for analysis. | Yes | 1 |
-| FR03 | The system must display personalized recommendations including destinations, activities, and lodging. | Yes | 2 |
-| FR04 | The system must allow saving recommendations to the user’s history. | No | — |
-| FR05 | The system must provide filters for budget and trip type. | No | — |
+| FR01 | Responsive Design. | Yes | 1 |
+| UR01 | Fast Content Loading. | Yes | 2 |
+| FR16 | Save Favorite Places. | Yes | 2 |
+| FR07 | Basic Search by Destination and Budget | Yes | 3 |
+| FR03 | Fast and Reliable recomendations | Yes | 4 |
+| FR11 | Search History of Previous Searches | Yes | 2 |
 
 ---
 
