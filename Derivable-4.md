@@ -33,9 +33,9 @@ The **Destina** system follows a client-server web architecture:
 - **Database:** PostgreSQL  
 - **AI API:** REST connection to external AI services 
 
-*(Insert UML Deployment Diagram here showing the components and connections.)*
 
 <img width="2143" height="751" alt="Despliegue drawio (2)" src="https://github.com/user-attachments/assets/155392b6-98ea-432b-af58-55c0337f809f" />
+
 
 ### 2.2. Implementation View
 
@@ -45,7 +45,9 @@ Main components:
 - **Database (PostgreSQL):** User data, search history, recommendations.  
 - **AI Module:** Handles requests and generates personalized suggestions.
 
+
 <img width="691" height="378" alt="Componentes_P1 drawio" src="https://github.com/user-attachments/assets/ec23759e-11ff-44c7-aa7f-058fdefa9dab" />
+
 
 ---
 
@@ -56,7 +58,9 @@ Main entities:
 - **Request:** Free-text input submitted by the user.  
 - **Recommendation:** AI-generated response linked to the user request.
 
+
 <img width="1088" height="650" alt="501851421-5ff74729-ecac-4183-bb23-5ccf85e99d33" src="https://github.com/user-attachments/assets/a2a3c49f-158e-48ad-8063-c4d198e6107b" />
+
 
 ---
 
