@@ -7,13 +7,19 @@ The **Destina** system aims to provide a personalized travel planning experience
 Below are the functional requirements defined in *Deliverable 1* and their implementation status.
 
 | Requirement ID | Description | Developed | Sprint |
-|----------------|--------------|------------|---------|
+|----------------|-------------|------------|---------|
 | FR01 | Responsive Design. | Yes | 1 |
 | UR01 | Fast Content Loading. | Yes | 2 |
+| FR03 | Fast and Reliable Recommendations. | Yes | 4 |
+| FR07.1 | Basic Search by Destination and Budget. | Yes | 3 |
+| FR07.2 | Destination Suggestions Based on Budget. | Yes | 4 |
+| FR07.3 | Detailed Expense Breakdown. | Yes | 4 |
+| FR08 | Filtering by Personal Interests. | No | - |
+| FR11 | Search History of Previous Searches. | Yes | 2 |
+| FR13 | Lead Capture Form. | Yes | 4 |
+| FR15.1 | Group Travel Planning. | No | - |
+| FR15.2 | Share Travel Plans. | No | - |
 | FR16 | Save Favorite Places. | Yes | 2 |
-| FR07 | Basic Search by Destination and Budget | Yes | 3 |
-| FR03 | Fast and Reliable recomendations | Yes | 4 |
-| FR11 | Search History of Previous Searches | Yes | 2 |
 
 ---
 
